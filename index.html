@@ -1028,7 +1028,15 @@
       const allItems = useMemo(() => [...KNT_HANDBOOK_ITEMS, ...(userMnemonics || [])], [userMnemonics]);
       const filtered = useMemo(() => {
         return allItems.filter(it => {
-          const matchCat = activeCat === 'all' ? true : activeCat === 'personal' ? it.isCustom : it.category === activeCat;
+          const matchCat = activeCat === 'all'
+            ? true
+            : activeCat === 'personal'
+            ? Boolean(it.isCustom)
+            : activeCat === 'ch3'
+            ? (it.category === 'ch3' || it.category === 'ch7')
+            : activeCat === 'ch4'
+            ? (it.category === 'ch4' || it.category === 'ch5')
+            : it.category === activeCat;
           if (!matchCat) return false;
           if (!search.trim()) return true;
           const q = search.toLowerCase();
@@ -2218,21 +2226,21 @@
         return () => clearInterval(iv);
       }, [mode, timerConfig.enabled, isTimerPaused, isTimeoutModalOpen]);
 
-      // --- EXAM TIMER ---
+      // --- EXAM TIMER (FRESH REF + NO SIDE EFFECTS IN STATE UPDATER) ---
+      const submitExamRef = useRef(null);
       useEffect(() => {
         if (mode !== 'exam' || !examRunning || examSubmitted) return;
         const iv = setInterval(() => {
-          setExamTimeRemaining(prev => {
-            if (prev <= 1) {
-              clearInterval(iv);
-              handleSubmitExam();
-              return 0;
-            }
-            return prev - 1;
-          });
+          setExamTimeRemaining(prev => (prev > 0 ? prev - 1 : 0));
         }, 1000);
         return () => clearInterval(iv);
       }, [mode, examRunning, examSubmitted]);
+
+      useEffect(() => {
+        if (mode === 'exam' && examRunning && !examSubmitted && examTimeRemaining === 0) {
+          if (submitExamRef.current) submitExamRef.current();
+        }
+      }, [mode, examRunning, examSubmitted, examTimeRemaining]);
 
       // --- STUDENT AUTH SESSION & DATA BINDING ---
       useEffect(() => {
@@ -2342,10 +2350,18 @@
         };
       };
 
+      const hasHydratedRef = useRef(false);
+      const skipNextAutoSyncRef = useRef(false);
+
       // --- UNIFIED SEQUENTIAL HYDRATION (IndexedDB first -> Cloud pull merge after) ---
       useEffect(() => {
-        if (!currentUser) return;
+        if (!currentUser) {
+          hasHydratedRef.current = false;
+          skipNextAutoSyncRef.current = false;
+          return;
+        }
         let cancelled = false;
+        hasHydratedRef.current = false;
         const hydrateAll = async () => {
           try {
             const localNotes = await EduNotesDB.getAll();
@@ -2425,9 +2441,13 @@
                 }
               }
               setLastSyncedTime(new Date().toLocaleTimeString('vi-VN'));
+              skipNextAutoSyncRef.current = true;
             }
           } catch (e) {}
-          if (!cancelled) setSyncStatus('synced');
+          if (!cancelled) {
+            hasHydratedRef.current = true;
+            setSyncStatus('synced');
+          }
         };
         hydrateAll();
         return () => { cancelled = true; };
@@ -3148,6 +3168,7 @@
           setShuffleToast(`📚 Hoàn thành bài thi (${scoreOn10.toFixed(1)}/10). Đã nạp ${wrongCount} câu chưa đạt vào 🔴 Hộp 1.`);
         }
       };
+      submitExamRef.current = handleSubmitExam;
 
       const examScore = useMemo(() => {
         if (!examSubmitted) return { correct: 0, total: 0, pct: 0, score: '0.0', passed: false, chapterBreakdown: {} };
@@ -3196,14 +3217,15 @@
         }, 1200);
       };
 
-      const hasHydratedRef = useRef(false);
       useEffect(() => {
         if (!currentUser || !syncKey) {
-          hasHydratedRef.current = false;
           return;
         }
         if (!hasHydratedRef.current) {
-          hasHydratedRef.current = true;
+          return;
+        }
+        if (skipNextAutoSyncRef.current) {
+          skipNextAutoSyncRef.current = false;
           return;
         }
         setSyncStatus('syncing');
@@ -3226,19 +3248,28 @@
       const handlePasteImage = async (e, qId) => {
         const items = (e.clipboardData || e.originalEvent?.clipboardData)?.items;
         if (!items) return;
+        const imageBlobs = [];
         for (let i = 0; i < items.length; i++) {
           if (items[i].kind === 'file' && items[i].type.startsWith('image/')) {
             const blob = items[i].getAsFile();
-            try {
-              const compressed = await compressImage(blob, 1200, 0.82);
-              const curImages = [...(notes[qId]?.images || []), compressed];
-              const updated = { ...(notes[qId] || {}), text: notes[qId]?.text || '', images: curImages, updatedAt: Date.now() };
-              EduNotesDB.set(qId, updated);
-              handleSaveAndSync({ ...notes, [qId]: updated });
-              SoundFX.blip();
-            } catch (err) {}
+            if (blob) imageBlobs.push(blob);
           }
         }
+        if (imageBlobs.length === 0) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const compressedList = [];
+        for (const blob of imageBlobs) {
+          try {
+            compressedList.push(await compressImage(blob, 1200, 0.82));
+          } catch (err) {}
+        }
+        if (compressedList.length === 0) return;
+        const curImages = [...(notes[qId]?.images || []), ...compressedList];
+        const updated = { ...(notes[qId] || {}), text: notes[qId]?.text || '', images: curImages, updatedAt: Date.now() };
+        EduNotesDB.set(qId, updated);
+        handleSaveAndSync({ ...notes, [qId]: updated });
+        SoundFX.blip();
       };
 
       const handleUploadImageFile = async (e, qId) => {
@@ -3295,12 +3326,45 @@
             hydratePracticeStatesFromUserAnswers(cloudData.userAnswers);
           }
           if (cloudData.leitnerBoxes) {
-            setLeitnerBoxes(cloudData.leitnerBoxes);
-            try { localStorage.setItem(SK.leitnerBoxes, JSON.stringify(cloudData.leitnerBoxes)); } catch (e) {}
+            setLeitnerBoxes(prev => {
+              const m = {
+                box1: Array.from(new Set([...prev.box1, ...(cloudData.leitnerBoxes.box1 || [])])),
+                box2: Array.from(new Set([...prev.box2, ...(cloudData.leitnerBoxes.box2 || [])])),
+                box3: Array.from(new Set([...prev.box3, ...(cloudData.leitnerBoxes.box3 || [])]))
+              };
+              try { localStorage.setItem(SK.leitnerBoxes, JSON.stringify(m)); } catch (e) {}
+              return m;
+            });
           }
           if (cloudData.gamification) {
-            setGamification(cloudData.gamification);
-            try { localStorage.setItem(SK.gamification, JSON.stringify(cloudData.gamification)); } catch (e) {}
+            setGamification(prev => {
+              const m = {
+                ...prev,
+                exp: Math.max(prev.exp || 0, cloudData.gamification.exp || 0),
+                bestStreak: Math.max(prev.bestStreak || 0, cloudData.gamification.bestStreak || 0),
+                totalAnswered: Math.max(prev.totalAnswered || 0, cloudData.gamification.totalAnswered || 0),
+                totalCorrect: Math.max(prev.totalCorrect || 0, cloudData.gamification.totalCorrect || 0)
+              };
+              try { localStorage.setItem(SK.gamification, JSON.stringify(m)); } catch (e) {}
+              return m;
+            });
+          }
+          if (Array.isArray(cloudData.userMnemonics)) {
+            setUserCustomMnemonics(prev => {
+              const byId = new Map();
+              [...prev, ...cloudData.userMnemonics].forEach(item => {
+                if (item && item.id) byId.set(item.id, item);
+              });
+              const merged = Array.from(byId.values());
+              try { localStorage.setItem(SK.userMnemonics, JSON.stringify(merged)); } catch (e) {}
+              return merged;
+            });
+          }
+          if (cloudData.currentIndex !== undefined && cloudData.currentIndex !== null) {
+            const idxNum = Number(cloudData.currentIndex);
+            if (Number.isInteger(idxNum)) {
+              setPracticeIndex(Math.max(0, Math.min(RAW_QUESTIONS.length - 1, idxNum)));
+            }
           }
           setLastSyncedTime(new Date().toLocaleTimeString('vi-VN'));
           alert('Kết nối thành công! Đã đồng bộ dữ liệu.');
@@ -3389,6 +3453,7 @@
           }
         };
         reader.readAsText(file);
+        e.target.value = '';
       };
 
       const saveTimerConfig = (cfg) => {
@@ -4426,7 +4491,6 @@
                       rows="3"
                       value={notes[currentQ.id]?.text || ''}
                       onChange={(e) => handleUpdateNoteText(currentQ.id, e.target.value)}
-                      onPaste={(e) => handlePasteImage(e, currentQ.id)}
                       placeholder="Ghi chú kiến thức kiểm nghiệm, công thức DĐVN V hoặc bấm Ctrl+V để dán ảnh trực tiếp..."
                       className="w-full p-3 rounded-xl text-sm bg-white/80 dark:bg-black/40 border border-black/[0.08] dark:border-white/[0.1] focus:outline-none focus:ring-2 focus:ring-[#007AFF]"
                     />
@@ -4820,6 +4884,8 @@
                                 const idx = displayedQuestions.findIndex(item => item.id === q.id);
                                 startFilteredPractice(displayedQuestions, idx !== -1 ? idx : 0, matrixFilter);
                               } else {
+                                if (spacedAdvanceTimerRef.current) clearTimeout(spacedAdvanceTimerRef.current);
+                                setMode('practice');
                                 setActivePracticeFilter(null);
                                 setActiveLabFilter(null);
                                 setSelectedChapter(matrixChapterFilter);
@@ -4871,6 +4937,8 @@
                             }
                           } else if (val >= 1 && val <= RAW_QUESTIONS.length) {
                             SoundFX.tick();
+                            if (spacedAdvanceTimerRef.current) clearTimeout(spacedAdvanceTimerRef.current);
+                            setMode('practice');
                             setActivePracticeFilter(null);
                             setActiveLabFilter(null);
                             setSelectedChapter('all');
