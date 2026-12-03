@@ -4412,6 +4412,9 @@
       const [isProfileOpen, setIsProfileOpen] = useState(urlParams.get('profile') === '1');
       const [isSyncOpen, setIsSyncOpen] = useState(urlParams.get('sync_modal') === '1');
       const [isNoteOpen, setIsNoteOpen] = useState(urlParams.get('note') === '1');
+      const [isTextNoteExpanded, setIsTextNoteExpanded] = useState(false);
+      const [questionCopied, setQuestionCopied] = useState(false);
+      const copyResetTimerRef = useRef(null);
       const [noteTab, setNoteTab] = useState(() => {
         try {
           const saved = localStorage.getItem('eduquiz_knt_note_tab');
@@ -5288,6 +5291,66 @@
         setMultiDrafts(prev => { const n = { ...prev }; delete n[currentQ.id]; return n; });
         setManualRevealed(prev => { const n = { ...prev }; delete n[currentQ.id]; return n; });
         setShuffleToast('↺ Đã đặt lại câu hỏi này để làm lại!');
+      };
+
+      useEffect(() => {
+        setQuestionCopied(false);
+      }, [currentQ?.id, mode]);
+
+      const copyTextToClipboard = async (text) => {
+        if (!text) return false;
+        let copied = false;
+        try {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          }
+        } catch (e) {}
+        if (!copied) {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            ta.style.left = '-9999px';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            ta.setSelectionRange(0, ta.value.length);
+            copied = document.execCommand('copy');
+            document.body.removeChild(ta);
+          } catch (e) {}
+        }
+        return copied;
+      };
+
+      const buildPlainQuestionCopyText = () => {
+        if (!currentQ) return '';
+        let promptBlock = `Câu ${currentQ.id}: ${currentQ.prompt}`;
+        if (matchingData) {
+          const leftLines = matchingData.leftItems.map(it => `${it.num}. ${it.text}`);
+          const rightLines = matchingData.rightItems.map(it => `${it.letter}. ${it.text}`);
+          promptBlock = `Câu ${currentQ.id}: ${matchingData.intro}\n${matchingData.leftTitle}:\n${leftLines.join('\n')}\n${matchingData.rightTitle}:\n${rightLines.join('\n')}`;
+        }
+        const opts = currentOptions.map((item, idx) => `${String.fromCharCode(65 + idx)}. ${item.data}`);
+        return opts.length > 0 ? `${promptBlock}\n${opts.join('\n')}` : promptBlock;
+      };
+
+      const handleCopyQuestion = async () => {
+        const text = buildPlainQuestionCopyText();
+        if (!text) return;
+        const ok = await copyTextToClipboard(text);
+        if (ok) {
+          SoundFX.tick();
+          setQuestionCopied(true);
+          if (copyResetTimerRef.current) clearTimeout(copyResetTimerRef.current);
+          copyResetTimerRef.current = setTimeout(() => setQuestionCopied(false), 1600);
+          setShuffleToast('📋 Đã sao chép câu hỏi & các đáp án!');
+        } else {
+          setShuffleToast('⚠️ Trình duyệt chặn clipboard, vui lòng thử lại.');
+        }
       };
 
       const handleChooseSingleOption = (originalIdx) => {
@@ -7121,6 +7184,21 @@
                     )}
 
                     <button
+                      id="copy-question-btn"
+                      type="button"
+                      onClick={handleCopyQuestion}
+                      title="Sao chép nhanh toàn bộ câu hỏi và các phương án"
+                      className={`flex items-center gap-1 px-2.5 sm:px-3 py-1 rounded-full text-xs font-semibold apple-press ${
+                        questionCopied
+                          ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30'
+                          : 'text-slate-600 dark:text-slate-300 bg-black/[0.04] dark:bg-white/[0.06] hover:bg-black/[0.08] dark:hover:bg-white/[0.1]'
+                      }`}
+                    >
+                      <span>{questionCopied ? '✓' : '📋'}</span>
+                      <span>{questionCopied ? 'Đã chép' : 'Sao chép'}</span>
+                    </button>
+
+                    <button
                       id="flag-toggle-btn"
                       onClick={() => toggleFlag(currentQ.id)}
                       title="Ghim câu hỏi (Phím F)"
@@ -7153,6 +7231,164 @@
                     </button>
                   </div>
                 </div>
+
+                {/* INLINE NOTE DRAWER (ABOVE QUESTION PROMPT) */}
+                {isNoteOpen && (
+                  <div
+                    id="inline-note-drawer"
+                    className="mb-5 p-4 sm:p-5 rounded-2xl bg-slate-500/[0.04] dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.1]"
+                    onPaste={(e) => handlePasteImage(e, currentQ.id)}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
+                      <span className="font-bold text-slate-800 dark:text-slate-200">
+                        📝 Ghi chú kiến thức (Câu {currentQ.id})
+                      </span>
+                      <div className="flex items-center gap-2 flex-wrap">
+                        <div className="inline-flex items-center p-0.5 rounded-full bg-black/[0.05] dark:bg-white/[0.08]">
+                          <button
+                            id="note-tab-text"
+                            type="button"
+                            onClick={() => { SoundFX.tick(); handleSwitchNoteTab('text'); }}
+                            className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition ${
+                              noteTab === 'text'
+                                ? 'bg-white dark:bg-[#2C2C2E] text-slate-900 dark:text-white shadow-sm'
+                                : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                            }`}
+                          >
+                            <span>⌨️ Chữ & Ảnh</span>
+                            {(notes[currentQ.id]?.text || notes[currentQ.id]?.images?.length > 0) && (
+                              <span className="w-1.5 h-1.5 rounded-full bg-[#007AFF]"></span>
+                            )}
+                          </button>
+                          <button
+                            id="note-tab-sketch"
+                            type="button"
+                            onClick={() => { SoundFX.tick(); handleSwitchNoteTab('sketch'); }}
+                            className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition ${
+                              noteTab === 'sketch'
+                                ? 'bg-white dark:bg-[#2C2C2E] text-slate-900 dark:text-white shadow-sm'
+                                : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                            }`}
+                          >
+                            <span>✒️ Viết tay vô hạn</span>
+                            {(notes[currentQ.id]?.sketch || notes[currentQ.id]?.sketchVectors?.strokes?.length > 0 || notes[currentQ.id]?.sketchVectors?.legacyBg) && (
+                              <span className="w-1.5 h-1.5 rounded-full bg-[#34C759]"></span>
+                            )}
+                          </button>
+                        </div>
+                        {noteTab === 'text' && (
+                          <button
+                            id="note-text-expand-btn"
+                            type="button"
+                            onClick={() => { SoundFX.tick(); setIsTextNoteExpanded(v => !v); }}
+                            title={isTextNoteExpanded ? 'Thu gọn khung ghi chú chữ' : 'Mở rộng khung ghi chú chữ'}
+                            className={`px-2.5 py-1 rounded-full text-[11px] font-semibold border transition apple-press ${
+                              isTextNoteExpanded
+                                ? 'bg-[#007AFF] text-white border-[#007AFF]'
+                                : 'bg-white/80 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 border-black/[0.08] dark:border-white/[0.12] hover:bg-black/[0.05]'
+                            }`}
+                          >
+                            {isTextNoteExpanded ? '⤡ Thu gọn' : '⤢ Mở rộng'}
+                          </button>
+                        )}
+                        <span className="flex items-center gap-1.5 text-[11px] text-slate-500">
+                          <span className="w-2 h-2 rounded-full bg-[#34C759]"></span>
+                          <span>Tự động lưu</span>
+                          {lastSyncedTime && <span>• {lastSyncedTime}</span>}
+                        </span>
+                      </div>
+                    </div>
+
+                    {noteTab === 'sketch' ? (
+                      <StylusSketchPad
+                        questionId={currentQ.id}
+                        initialDataUrl={notes[currentQ.id]?.sketch || ''}
+                        initialVectors={notes[currentQ.id]?.sketchVectors || null}
+                        resetNonce={noteResetNonce}
+                        onSaveSketch={(payload) => handleUpdateNoteSketch(currentQ.id, payload)}
+                        onPreview={(src) => openImageLightbox(src, `Ghi chú viết tay Câu ${currentQ.id}`)}
+                      />
+                    ) : (
+                      <>
+                        <textarea
+                          id="note-textarea"
+                          rows={isTextNoteExpanded ? 12 : 3}
+                          value={notes[currentQ.id]?.text || ''}
+                          onChange={(e) => handleUpdateNoteText(currentQ.id, e.target.value)}
+                          placeholder="Ghi chú kiến thức kiểm nghiệm, công thức DĐVN V, viết trực tiếp bằng Apple Pencil (Scribble) hoặc bấm Ctrl+V để dán ảnh..."
+                          className={`w-full p-3 rounded-xl text-sm bg-white/80 dark:bg-black/40 border border-black/[0.08] dark:border-white/[0.1] focus:outline-none focus:ring-2 focus:ring-[#007AFF] transition-all ${
+                            isTextNoteExpanded ? 'min-h-[260px] sm:min-h-[340px] resize-y' : 'min-h-[84px]'
+                          }`}
+                        />
+                        {notes[currentQ.id]?.sketch && (
+                          <div className="mt-3 p-2.5 rounded-xl bg-[#FAF9F5] border border-black/10 flex flex-col sm:flex-row items-start sm:items-center gap-3">
+                            <img
+                              src={notes[currentQ.id].sketch}
+                              alt="Ghi chú viết tay"
+                              onClick={() => openImageLightbox(notes[currentQ.id].sketch, `Ghi chú viết tay Câu ${currentQ.id}`)}
+                              className="w-full sm:w-44 h-24 object-contain rounded-lg bg-white border border-black/5 cursor-zoom-in"
+                            />
+                            <div className="flex-1 text-xs space-y-1.5">
+                              <div className="font-bold text-slate-800">✍️ Đã lưu ghi chú viết tay cho câu {currentQ.id}</div>
+                              <div className="flex flex-wrap items-center gap-2">
+                                <button
+                                  type="button"
+                                  onClick={() => handleSwitchNoteTab('sketch')}
+                                  className="px-3 py-1 rounded-full bg-[#007AFF] text-white font-semibold text-[11px] apple-press"
+                                >
+                                  ✏️ Mở bảng viết tay để sửa
+                                </button>
+                                <button
+                                  type="button"
+                                  onClick={() => openImageLightbox(notes[currentQ.id].sketch, `Ghi chú viết tay Câu ${currentQ.id}`)}
+                                  className="px-3 py-1 rounded-full bg-black/[0.06] text-slate-700 font-medium text-[11px] apple-press"
+                                >
+                                  🔍 Phóng to
+                                </button>
+                              </div>
+                            </div>
+                          </div>
+                        )}
+                        {notes[currentQ.id]?.images?.length > 0 && (
+                          <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2">
+                            {notes[currentQ.id].images.map((src, idx) => (
+                              <div key={idx} className="relative group rounded-xl overflow-hidden border border-black/10 aspect-video">
+                                <img src={src} alt="Ghi chú ảnh" onClick={() => openImageLightbox(src, `Ảnh ghi chú Câu ${currentQ.id}`)} className="w-full h-full object-cover cursor-zoom-in" />
+                                <button
+                                  onClick={() => handleDeleteImage(currentQ.id, idx)}
+                                  className="absolute top-1 right-1 w-6 h-6 rounded-full bg-black/60 hover:bg-[#FF3B30] text-white text-xs flex items-center justify-center"
+                                >
+                                  ✕
+                                </button>
+                              </div>
+                            ))}
+                          </div>
+                        )}
+                      </>
+                    )}
+
+                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <div className="flex items-center gap-2">
+                        {noteTab === 'text' && (
+                          <>
+                            <button
+                              onClick={() => fileInputRef.current?.click()}
+                              className="px-3 py-1.5 rounded-full bg-black/[0.05] dark:bg-white/[0.08] font-medium apple-press"
+                            >
+                              📎 Thêm ảnh từ máy
+                            </button>
+                            <input type="file" ref={fileInputRef} accept="image/*" multiple onChange={(e) => handleUploadImageFile(e, currentQ.id)} className="hidden" />
+                          </>
+                        )}
+                      </div>
+                      {hasNoteContent(notes[currentQ.id]) && (
+                        <button onClick={() => handleDeleteNote(currentQ.id)} className="text-[#FF3B30] hover:underline text-[11px] font-medium">
+                          Xóa toàn bộ ghi chú câu này
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                )}
 
                 {/* ALWAYS-VISIBLE WARNING BANNER FOR THE 10 FLAGGED QUESTIONS */}
                 {currentQ.needsReview && currentQ.warningNote && (
@@ -7247,147 +7483,6 @@
                         className="w-full max-h-[360px] object-contain mx-auto transition-transform duration-200 group-hover:scale-[1.01]"
                       />
                     </button>
-                  </div>
-                )}
-
-                {/* INLINE NOTE DRAWER */}
-                {isNoteOpen && (
-                  <div
-                    id="inline-note-drawer"
-                    className="mb-5 p-4 sm:p-5 rounded-2xl bg-slate-500/[0.04] dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.1]"
-                    onPaste={(e) => handlePasteImage(e, currentQ.id)}
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
-                      <span className="font-bold text-slate-800 dark:text-slate-200">
-                        📝 Ghi chú kiến thức (Câu {currentQ.id})
-                      </span>
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <div className="inline-flex items-center p-0.5 rounded-full bg-black/[0.05] dark:bg-white/[0.08]">
-                          <button
-                            id="note-tab-text"
-                            type="button"
-                            onClick={() => { SoundFX.tick(); handleSwitchNoteTab('text'); }}
-                            className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition ${
-                              noteTab === 'text'
-                                ? 'bg-white dark:bg-[#2C2C2E] text-slate-900 dark:text-white shadow-sm'
-                                : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
-                            }`}
-                          >
-                            <span>⌨️ Chữ & Ảnh</span>
-                            {(notes[currentQ.id]?.text || notes[currentQ.id]?.images?.length > 0) && (
-                              <span className="w-1.5 h-1.5 rounded-full bg-[#007AFF]"></span>
-                            )}
-                          </button>
-                          <button
-                            id="note-tab-sketch"
-                            type="button"
-                            onClick={() => { SoundFX.tick(); handleSwitchNoteTab('sketch'); }}
-                            className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition ${
-                              noteTab === 'sketch'
-                                ? 'bg-white dark:bg-[#2C2C2E] text-slate-900 dark:text-white shadow-sm'
-                                : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
-                            }`}
-                          >
-                            <span>✒️ Viết tay vô hạn</span>
-                            {(notes[currentQ.id]?.sketch || notes[currentQ.id]?.sketchVectors?.strokes?.length > 0 || notes[currentQ.id]?.sketchVectors?.legacyBg) && (
-                              <span className="w-1.5 h-1.5 rounded-full bg-[#34C759]"></span>
-                            )}
-                          </button>
-                        </div>
-                        <span className="flex items-center gap-1.5 text-[11px] text-slate-500">
-                          <span className="w-2 h-2 rounded-full bg-[#34C759]"></span>
-                          <span>Tự động lưu</span>
-                          {lastSyncedTime && <span>• {lastSyncedTime}</span>}
-                        </span>
-                      </div>
-                    </div>
-
-                    {noteTab === 'sketch' ? (
-                      <StylusSketchPad
-                        questionId={currentQ.id}
-                        initialDataUrl={notes[currentQ.id]?.sketch || ''}
-                        initialVectors={notes[currentQ.id]?.sketchVectors || null}
-                        resetNonce={noteResetNonce}
-                        onSaveSketch={(payload) => handleUpdateNoteSketch(currentQ.id, payload)}
-                        onPreview={(src) => openImageLightbox(src, `Ghi chú viết tay Câu ${currentQ.id}`)}
-                      />
-                    ) : (
-                      <>
-                        <textarea
-                          id="note-textarea"
-                          rows="3"
-                          value={notes[currentQ.id]?.text || ''}
-                          onChange={(e) => handleUpdateNoteText(currentQ.id, e.target.value)}
-                          placeholder="Ghi chú kiến thức kiểm nghiệm, công thức DĐVN V, viết trực tiếp bằng Apple Pencil (Scribble) hoặc bấm Ctrl+V để dán ảnh..."
-                          className="w-full p-3 rounded-xl text-sm bg-white/80 dark:bg-black/40 border border-black/[0.08] dark:border-white/[0.1] focus:outline-none focus:ring-2 focus:ring-[#007AFF]"
-                        />
-                        {notes[currentQ.id]?.sketch && (
-                          <div className="mt-3 p-2.5 rounded-xl bg-[#FAF9F5] border border-black/10 flex flex-col sm:flex-row items-start sm:items-center gap-3">
-                            <img
-                              src={notes[currentQ.id].sketch}
-                              alt="Ghi chú viết tay"
-                              onClick={() => openImageLightbox(notes[currentQ.id].sketch, `Ghi chú viết tay Câu ${currentQ.id}`)}
-                              className="w-full sm:w-44 h-24 object-contain rounded-lg bg-white border border-black/5 cursor-zoom-in"
-                            />
-                            <div className="flex-1 text-xs space-y-1.5">
-                              <div className="font-bold text-slate-800">✍️ Đã lưu ghi chú viết tay cho câu {currentQ.id}</div>
-                              <div className="flex flex-wrap items-center gap-2">
-                                <button
-                                  type="button"
-                                  onClick={() => handleSwitchNoteTab('sketch')}
-                                  className="px-3 py-1 rounded-full bg-[#007AFF] text-white font-semibold text-[11px] apple-press"
-                                >
-                                  ✏️ Mở bảng viết tay để sửa
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => openImageLightbox(notes[currentQ.id].sketch, `Ghi chú viết tay Câu ${currentQ.id}`)}
-                                  className="px-3 py-1 rounded-full bg-black/[0.06] text-slate-700 font-medium text-[11px] apple-press"
-                                >
-                                  🔍 Phóng to
-                                </button>
-                              </div>
-                            </div>
-                          </div>
-                        )}
-                        {notes[currentQ.id]?.images?.length > 0 && (
-                          <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2">
-                            {notes[currentQ.id].images.map((src, idx) => (
-                              <div key={idx} className="relative group rounded-xl overflow-hidden border border-black/10 aspect-video">
-                                <img src={src} alt="Ghi chú ảnh" onClick={() => openImageLightbox(src, `Ảnh ghi chú Câu ${currentQ.id}`)} className="w-full h-full object-cover cursor-zoom-in" />
-                                <button
-                                  onClick={() => handleDeleteImage(currentQ.id, idx)}
-                                  className="absolute top-1 right-1 w-6 h-6 rounded-full bg-black/60 hover:bg-[#FF3B30] text-white text-xs flex items-center justify-center"
-                                >
-                                  ✕
-                                </button>
-                              </div>
-                            ))}
-                          </div>
-                        )}
-                      </>
-                    )}
-
-                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-                      <div className="flex items-center gap-2">
-                        {noteTab === 'text' && (
-                          <>
-                            <button
-                              onClick={() => fileInputRef.current?.click()}
-                              className="px-3 py-1.5 rounded-full bg-black/[0.05] dark:bg-white/[0.08] font-medium apple-press"
-                            >
-                              📎 Thêm ảnh từ máy
-                            </button>
-                            <input type="file" ref={fileInputRef} accept="image/*" multiple onChange={(e) => handleUploadImageFile(e, currentQ.id)} className="hidden" />
-                          </>
-                        )}
-                      </div>
-                      {hasNoteContent(notes[currentQ.id]) && (
-                        <button onClick={() => handleDeleteNote(currentQ.id)} className="text-[#FF3B30] hover:underline text-[11px] font-medium">
-                          Xóa toàn bộ ghi chú câu này
-                        </button>
-                      )}
-                    </div>
                   </div>
                 )}
 
