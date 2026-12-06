@@ -1,0 +1,2619 @@
+[
+  {
+    "id": 404,
+    "chapterId": 1,
+    "chapter": "Chương 1",
+    "chapterTitle": "Đại cương về kiểm nghiệm thuốc và công tác tiêu chuẩn hóa",
+    "questionNumber": 39,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 75 (ghi chú ôn thi): Tài liệu PDF có lỗi đánh máy thừa chữ 'không' ('là thuốc không đáp ứng đầy đủ...') ở phần giải thích cho Thuốc đạt tiêu chuẩn; đã hiệu đính đúng theo định nghĩa chuẩn.",
+    "prompt": "Theo quy định kiểm nghiệm thuốc, “thuốc đạt tiêu chuẩn” (thuốc bảo đảm chất lượng) được định nghĩa là thuốc:",
+    "options": [
+      "Có hàm lượng hoạt chất cao hơn mức giới hạn trên của tiêu chuẩn quy định",
+      "Không đáp ứng một vài chỉ tiêu phụ nhưng vẫn được phép lưu hành",
+      "Chỉ cần đạt các chỉ tiêu về hình thức cảm quan và nhãn bao bì",
+      "Đáp ứng đầy đủ các yêu cầu kỹ thuật tiêu chuẩn đã đề ra (đáp ứng đầy đủ các mức chất lượng trong tiêu chuẩn chất lượng đã đăng ký)"
+    ],
+    "correctAnswers": [
+      "Đáp ứng đầy đủ các yêu cầu kỹ thuật tiêu chuẩn đã đề ra (đáp ứng đầy đủ các mức chất lượng trong tiêu chuẩn chất lượng đã đăng ký)"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 405,
+    "chapterId": 1,
+    "chapter": "Chương 1",
+    "chapterTitle": "Đại cương về kiểm nghiệm thuốc và công tác tiêu chuẩn hóa",
+    "questionNumber": 40,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 75 (ghi chú ôn thi, tiếp trang 76): Câu hỏi được biên soạn để phân biệt rõ khái niệm \"Đơn vị đóng gói\" và \"Đơn vị bao gói\" từ phần lấy mẫu kiểm tra.",
+    "prompt": "Trong công tác lấy mẫu kiểm tra chất lượng thuốc, “đơn vị đóng gói” và “đơn vị bao gói” được phân biệt đúng như thế nào?",
+    "options": [
+      "Đơn vị đóng gói là mẫu lưu tại phòng kiểm nghiệm; đơn vị bao gói là mẫu thử ban đầu",
+      "Đơn vị đóng gói là dụng cụ đóng gói trực tiếp sản phẩm (chai đựng thuốc viên, vỉ thuốc); đơn vị bao gói là dạng bao gói lặp lại trong lô (thùng, hòm, hộp)",
+      "Đơn vị bao gói là dụng cụ đóng gói trực tiếp sản phẩm (vỉ thuốc, chai); đơn vị đóng gói là thùng, hòm, hộp bên ngoài",
+      "Cả đơn vị đóng gói và đơn vị bao gói đều chỉ từng viên thuốc hoặc ống thuốc riêng lẻ"
+    ],
+    "correctAnswers": [
+      "Đơn vị đóng gói là dụng cụ đóng gói trực tiếp sản phẩm (chai đựng thuốc viên, vỉ thuốc); đơn vị bao gói là dạng bao gói lặp lại trong lô (thùng, hòm, hộp)"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 406,
+    "chapterId": 1,
+    "chapter": "Chương 1",
+    "chapterTitle": "Đại cương về kiểm nghiệm thuốc và công tác tiêu chuẩn hóa",
+    "questionNumber": 41,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 76 (ghi chú ôn thi): Trích quy định tỷ lệ lấy mẫu trong hai trường hợp tại mục 'Các trường hợp lấy mẫu'.",
+    "prompt": "Theo quy định về các trường hợp lấy mẫu kiểm tra chất lượng thuốc tại cơ sở sản xuất, tỷ lệ số lô phải lấy mẫu đối với trường hợp tự kiểm tra chất lượng (KCS) và kiểm tra giám sát chất lượng lần lượt là:",
+    "options": [
+      "Cả hai trường hợp đều lấy ngẫu nhiên 2% số lô sản xuất trong năm",
+      "Tự kiểm tra chất lượng: 50% số lô sản xuất; Kiểm tra giám sát chất lượng: 5% số lô sản xuất trong năm",
+      "Tự kiểm tra chất lượng: 10% số lô sản xuất; Kiểm tra giám sát chất lượng: 100% số lô sản xuất trong năm",
+      "Tự kiểm tra chất lượng: 100% số lô sản xuất; Kiểm tra giám sát chất lượng: 10% số lô sản xuất trong năm (hoặc theo quy định của Bộ/Sở Y tế)"
+    ],
+    "correctAnswers": [
+      "Tự kiểm tra chất lượng: 100% số lô sản xuất; Kiểm tra giám sát chất lượng: 10% số lô sản xuất trong năm (hoặc theo quy định của Bộ/Sở Y tế)"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 407,
+    "chapterId": 1,
+    "chapter": "Chương 1",
+    "chapterTitle": "Đại cương về kiểm nghiệm thuốc và công tác tiêu chuẩn hóa",
+    "questionNumber": 42,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 76 (ghi chú ôn thi): Tổng hợp trình tự lấy mẫu và chia mẫu từ mục 13 'Tiến hành kiểm nghiệm'.",
+    "prompt": "Trong quy trình lấy mẫu kiểm nghiệm thuốc từ lô sản xuất, trình tự hình thành các loại mẫu đúng là:",
+    "options": [
+      "Lấy trực tiếp mẫu thử và mẫu lưu từ từng viên thuốc mà không cần lập mẫu chung",
+      "Lấy mẫu trung bình thí nghiệm → gộp thành mẫu chung → chia thành mẫu riêng → lấy mẫu ban đầu và mẫu lưu",
+      "Lấy mẫu chung → trộn thành mẫu riêng → chia thành mẫu ban đầu → lấy mẫu trung bình thí nghiệm → chia thành mẫu lưu và mẫu thử",
+      "Lấy các mẫu ban đầu từ đơn vị bao gói → gộp thành mẫu riêng → trộn thành mẫu chung → lấy mẫu trung bình thí nghiệm → chia thành mẫu lưu và mẫu thử"
+    ],
+    "correctAnswers": [
+      "Lấy các mẫu ban đầu từ đơn vị bao gói → gộp thành mẫu riêng → trộn thành mẫu chung → lấy mẫu trung bình thí nghiệm → chia thành mẫu lưu và mẫu thử"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 408,
+    "chapterId": 1,
+    "chapter": "Chương 1",
+    "chapterTitle": "Đại cương về kiểm nghiệm thuốc và công tác tiêu chuẩn hóa",
+    "questionNumber": 43,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 76 (ghi chú ôn thi, tiếp trang 77): Biên soạn từ câu hỏi nhớ lại \"? Điền những gì vào phiếu kiểm nghiệm\" và nội dung chính của Phiếu kiểm nghiệm.",
+    "prompt": "Theo quy định về kiểm nghiệm thuốc, những phát biểu nào sau đây đúng về nội dung và thủ tục của Phiếu kiểm nghiệm?",
+    "options": [
+      "Khi thử độ tinh khiết, nếu phát hiện thấy tạp chất lạ không ghi trong chuyên luận thì vẫn phải ghi vào kết quả thử",
+      "Phiếu kiểm nghiệm cần có chữ ký và con dấu của giám đốc cơ quan kiểm nghiệm hoặc đơn vị",
+      "Không cần ghi tạp chất lạ vào kết quả thử nếu tạp chất đó chưa được đề cập trong chuyên luận",
+      "Phần tiêu đề gồm tên cơ quan kiểm nghiệm, số phiếu kiểm nghiệm, tên mẫu và lý lịch mẫu kiểm nghiệm",
+      "Phải ghi các chỉ tiêu thử, kết quả và kết luận cuối cùng về mẫu thuốc kiểm nghiệm"
+    ],
+    "correctAnswers": [
+      "Khi thử độ tinh khiết, nếu phát hiện thấy tạp chất lạ không ghi trong chuyên luận thì vẫn phải ghi vào kết quả thử",
+      "Phiếu kiểm nghiệm cần có chữ ký và con dấu của giám đốc cơ quan kiểm nghiệm hoặc đơn vị",
+      "Phần tiêu đề gồm tên cơ quan kiểm nghiệm, số phiếu kiểm nghiệm, tên mẫu và lý lịch mẫu kiểm nghiệm",
+      "Phải ghi các chỉ tiêu thử, kết quả và kết luận cuối cùng về mẫu thuốc kiểm nghiệm"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 409,
+    "chapterId": 1,
+    "chapter": "Chương 1",
+    "chapterTitle": "Đại cương về kiểm nghiệm thuốc và công tác tiêu chuẩn hóa",
+    "questionNumber": 44,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 76 (ghi chú ôn thi): Trích quy định ưu tiên lấy mẫu giám sát và thanh tra đột xuất tại mục 12 \"Lấy mẫu kiểm tra\".",
+    "prompt": "Trong công tác lấy mẫu kiểm tra giám sát chất lượng hoặc thanh tra thuốc, quy định nào sau đây đúng?",
+    "options": [
+      "Chỉ lấy mẫu kiểm tra giám sát đối với thuốc có giá trị kinh tế thấp và luôn có chất lượng ổn định",
+      "Ưu tiên lấy mẫu kiểm tra giám sát đối với thuốc chữa bệnh, có giá trị kinh tế cao, chất lượng không ổn định và đặc biệt có nghi ngờ về hàm lượng hoặc hiệu lực tác dụng",
+      "Thanh tra đột xuất được tiến hành khi có thông tin về chất lượng thuốc xấu, không an toàn, ít hiệu lực và đặc biệt là thuốc giả hay thuốc kém chất lượng",
+      "Việc lấy mẫu do thanh tra viên hoặc cán bộ có giấy ủy nhiệm của cơ quan kiểm tra, thanh tra thực hiện và có sự chứng kiến của cán bộ cơ sở",
+      "Cơ quan thanh tra đột xuất không cần sự chứng kiến của cán bộ cơ sở khi lấy mẫu"
+    ],
+    "correctAnswers": [
+      "Ưu tiên lấy mẫu kiểm tra giám sát đối với thuốc chữa bệnh, có giá trị kinh tế cao, chất lượng không ổn định và đặc biệt có nghi ngờ về hàm lượng hoặc hiệu lực tác dụng",
+      "Thanh tra đột xuất được tiến hành khi có thông tin về chất lượng thuốc xấu, không an toàn, ít hiệu lực và đặc biệt là thuốc giả hay thuốc kém chất lượng",
+      "Việc lấy mẫu do thanh tra viên hoặc cán bộ có giấy ủy nhiệm của cơ quan kiểm tra, thanh tra thực hiện và có sự chứng kiến của cán bộ cơ sở"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 410,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 80,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 3: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Acetat theo DĐVN V như sau: Hòa tan khoảng 30 mg chế phẩm trong 3 ml nước hoặc lấy 3 ml dung dịch theo chỉ dẫn trong chuyên luận. Thêm lần lượt 0,25 ml dung dịch lanthan nitrat 5 % (TT), 0,1 ml dung dịch iod 0,1 N và 0,05 ml dung dịch amoniac 2 M (TT) và đun nóng hỗn hợp cẩn thận đến sôi, sau vài phút xuất hiện tủa màu xanh lam hay màu xanh lam thẫm. Anh/chị hãy cho biết vai trò của dung dịch amoniac",
+    "options": [
+      "Tạo phức màu xanh trực tiếp với iod",
+      "Làm dung môi hòa tan chế phẩm",
+      "Làm môi trường cho phản ứng",
+      "Là thuốc thử nhận diện"
+    ],
+    "correctAnswers": [
+      "Làm môi trường cho phản ứng"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 411,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 81,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 3-4: Đáp án 'AgNO3' nằm ở đầu trang 4; thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Arseniat theo DĐVN V như sau: Hòa tan khoảng 0,10g chế phẩm trong 2ml nước hoặc lấy 2ml dung dịch theo chỉ dẫn trong chuyên luận, thêm 1ml dung dịch bạc nitrat 2% (TT) sẽ tạo thành tủa màu nâu đỏ, tủa này tan khi thêm một lượng dung dịch acid nitric loãng (TT) hoặc một lượng dung dịch amoniac. Anh/chị hãy cho biết thuốc thử nào đóng vai trò là thuốc thử nhận diện",
+    "options": [
+      "Dung dịch acid hydrocloric",
+      "Dung dịch acid nitric loãng",
+      "AgNO3",
+      "Dung dịch amoniac"
+    ],
+    "correctAnswers": [
+      "AgNO3"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 412,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 82,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 4: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Bari (muối) theo DĐVN V như sau: Lấy một lượng dung dịch muối bari như chỉ dẫn trong chuyên luận, thêm vài giọt dung dịch acid sulfuric loãng (TT) sẽ xuất hiện tủa trắng, tủa này không tan trong dung dịch acid hydrocloric 10 % (TT) và dung dịch acid nitric loãng (TT). Anh/chị hãy cho biết thuốc thử nào đóng vai trò là thuốc thử nhận diện.",
+    "options": [
+      "Dung dịch acid hydrocloric 10 %",
+      "Dung dịch acid sulfuric loãng",
+      "Dung dịch amoni oxalat",
+      "Dung dịch acid nitric loãng"
+    ],
+    "correctAnswers": [
+      "Dung dịch acid sulfuric loãng"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 413,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 83,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 4: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Bari (muối) theo DĐVN V như sau: Lấy một lượng dung dịch muối bari như chỉ dẫn trong chuyên luận, thêm vài giọt dung dịch acid sulfuric loãng (TT) sẽ xuất hiện tủa trắng, tủa này không tan trong dung dịch acid hydrocloric 10 % (TT) và dung dịch acid nitric loãng (TT). Anh/chị hãy cho biết vai trò của dung dịch acid sulfuric loãng.",
+    "options": [
+      "Làm môi trường cho phản ứng",
+      "Làm dung môi hòa tan chế phẩm",
+      "Thuốc thử nhận diện",
+      "Hòa tan tủa tạp chất"
+    ],
+    "correctAnswers": [
+      "Thuốc thử nhận diện"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 414,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 84,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 4: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Bismuth (muối) theo DĐVN V như sau: Thêm 10 ml dung dịch acid hydrocloric 10 % (TT) vào 0,5 g chế phẩm hoặc dùng 10 ml dung dịch theo chỉ dẫn trong chuyên luận. Đun sôi trong 1 min, để nguội rồi lọc nếu cần. Thêm 20 ml nước vào 1 ml dung dịch thu được ở trên, xuất hiện tủa trắng hay hơi vàng, tủa này sẽ chuyển thành nâu khi thêm 0,05 ml đến 0,1 ml dung dịch natri Sulfid (TT). Anh/chị hãy cho biết thuốc thử nào đóng vai trò là thuốc thử nhận diện.",
+    "options": [
+      "Dung dịch natri Sulfid",
+      "Dung dịch natri hydroxyd",
+      "Nước cất",
+      "Dung dịch acid hydrocloric 10 %"
+    ],
+    "correctAnswers": [
+      "Dung dịch natri Sulfid"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 415,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 85,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 4: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Borat theo DĐVN V như sau: Lấy 5 ml dung dịch chế phẩm 10 %, thêm 0,5 ml dung dịch acid hydrocloric loãng (TT) và 0,5 ml cồn nghệ (TT), sẽ cho màu nâu; thêm 1 ml dung dịch natri hydroxyd 10 % (TT), màu nâu chuyển thành lam hay lục. Anh/chị hãy cho biết vai trò của dung dịch natri hydroxyd.",
+    "options": [
+      "Chuyển Borat thành acid Boric",
+      "Làm môi trường cho phản ứng",
+      "Làm dung môi hòa tan chế phẩm",
+      "Là thuốc thử nhận diện"
+    ],
+    "correctAnswers": [
+      "Làm môi trường cho phản ứng"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 416,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 86,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 4: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Bromid theo DĐVN V như sau: Hòa tan một lượng chế phẩm có chứa khoảng 3 mg ion bromid trong 2 ml nước hoặc dùng 2 ml dung dịch theo chỉ dẫn trong chuyên luận. Acid hóa bằng dung dịch acid nitric loãng (TT) và thêm 0,4 ml dung dịch bạc nitrat 4 % (TT). Lắc và để yên, có tủa màu vàng nhạt lổn nhổn tạo thành. Lọc lấy tủa, rửa tủa ba lần, mỗi lần với 1 ml nước. Phân tán tủa trong 2 ml nước, thêm 1,5 ml dung dịch amoniac 10M (TT), tủa khó tan. Anh/chị hãy cho biết thuốc thử nào đóng vai trò là thuốc thử nhận diện",
+    "options": [
+      "Dung dịch amoniac 10M",
+      "Dung dịch bạc nitrat",
+      "Dung dịch kali cromat",
+      "Dung dịch acid nitric loãng"
+    ],
+    "correctAnswers": [
+      "Dung dịch bạc nitrat"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 417,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 87,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 5: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính Calci (muối) theo DĐVN V như sau: Lấy khoảng 20 mg chế phẩm hoặc một lượng chế phẩm theo chỉ dẫn trong chuyên luận, hòa tan trong 5 ml dung dịch acid acetic 5 M (TT), thêm 0,5 ml dung dịch kali ferocyanid (TT), dung dịch vẫn trong, thêm khoảng 50 mg amoni clorid (TT), tạo thành tủa kết tinh trắng. Anh/chị hãy cho biết vai trò của dung dịch acid acetic.",
+    "options": [
+      "Là thuốc thử nhận diện",
+      "Làm chất chỉ thị cho phản ứng",
+      "Tạo tủa kết tinh trắng với Calci",
+      "Làm môi trường cho phản ứng"
+    ],
+    "correctAnswers": [
+      "Làm môi trường cho phản ứng"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 418,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 88,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 8: Thẻ H/Đ chỉ có đáp án đúng, đã bổ sung 3 phương án nhiễu tham khảo",
+    "prompt": "Qui trình định tính acetat theo DĐVN V như sau: Hòa tan khoảng 30 mg chế phẩm trong 3 ml nước hoặc lấy 3 ml dung dịch theo chỉ dẫn trong chuyên luận. Thêm lần lượt 0,25 ml dung dịch lanthan nitrat 5 % (TT), 0,1 ml dung dịch iod 0,1 N và 0,05 ml dung dịch amoniac 2 M (TT) và đun nóng hỗn hợp cẩn thận đến sôi, sau vài phút xuất hiện tủa màu xanh lam hay màu xanh lam thẫm. Anh/chị hãy cho biết vai trò của dung dịch iod 0,1 N.",
+    "options": [
+      "Làm dung môi hòa tan chế phẩm",
+      "Làm môi trường cho phản ứng",
+      "Là thuốc thử nhận diện",
+      "Oxi hóa ion acetat thành acid acetic"
+    ],
+    "correctAnswers": [
+      "Là thuốc thử nhận diện"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 419,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 89,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 65 (ghi chú ôn thi, tiếp trang 66): Câu 172 trong PDF ghi nhầm tên nhớ miệng là \"Natri sulfit\" trong khi quy trình DĐVN V trích bên dưới ghi rõ thuốc thử là Natri sulfid (TT) tạo tủa đỏ cam.",
+    "prompt": "Trong quy trình định tính Stibi (Sb) theo DĐVN V (hòa tan chế phẩm trong dung dịch natri kali tartrat 5% rồi nhỏ từng giọt dung dịch natri sulfid TT), vai trò của natri sulfid và hiện tượng quan sát được là:",
+    "options": [
+      "Là thuốc thử nhận diện, tạo tủa màu đỏ cam (Sb2S3 hoặc Sb2S5), tủa này tan khi thêm dung dịch natri hydroxyd 2 M",
+      "Là thuốc thử nhận diện, tạo tủa màu trắng không tan trong dung dịch natri hydroxyd 2 M",
+      "Làm môi trường kiềm để chuyển Stibi thành muối nội phức tartrat kép không màu",
+      "Dùng để oxy hóa ion Sb(III) thành phức màu xanh tím đặc trưng"
+    ],
+    "correctAnswers": [
+      "Là thuốc thử nhận diện, tạo tủa màu đỏ cam (Sb2S3 hoặc Sb2S5), tủa này tan khi thêm dung dịch natri hydroxyd 2 M"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 420,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 90,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 66 (ghi chú ôn thi, câu 172 bắt đầu từ trang 65): Trích giải thích cơ chế hòa tan muối Stibi bằng natri kali tartrat.",
+    "prompt": "Trong phép thử định tính Stibi (Sb) theo DĐVN V, mục đích của việc đun nóng nhẹ chế phẩm với dung dịch natri kali tartrat 5% trước khi cho tác dụng với natri sulfid là gì?",
+    "options": [
+      "Tạo trực tiếp tủa màu đỏ cam với ion stibi",
+      "Chuyển các dạng muối Stibi thành muối nội phức tartrat kép kali và stibi (KOOC–CHOH–CHOH–COOSbO) dễ tan",
+      "Kết tủa loại bỏ tạp chất kim loại nặng trước khi nhận diện",
+      "Tạo môi trường acid mạnh để giải phóng khí H2S"
+    ],
+    "correctAnswers": [
+      "Chuyển các dạng muối Stibi thành muối nội phức tartrat kép kali và stibi (KOOC–CHOH–CHOH–COOSbO) dễ tan"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 421,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 91,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 66 (ghi chú ôn thi): Biên soạn từ câu 176 'Cho qui trình định tính peroxyd bằng KI, hỏi vai trò của Iod/hồ tinh bột'.",
+    "prompt": "Trong quy trình định tính Peroxyd bằng kali iodid (KI) trong môi trường acid hóa nhẹ bằng acid sulfuric (phản ứng B), vai trò của hồ tinh bột khi iod được giải phóng là gì?",
+    "options": [
+      "Làm chất xúc tác cho phản ứng oxy hóa khử giữa peroxyd và KI",
+      "Chiết acid pecromic màu xanh ra khỏi pha nước",
+      "Trung hòa lượng acid sulfuric dư trong dung dịch thử",
+      "Tạo phức màu xanh với iod để kiểm tra xác nhận chất màu đỏ được giải phóng đúng là iod"
+    ],
+    "correctAnswers": [
+      "Tạo phức màu xanh với iod để kiểm tra xác nhận chất màu đỏ được giải phóng đúng là iod"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 422,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 92,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 66 (ghi chú ôn thi): Trích bảng định tính Peroxyd phản ứng A (kali dicromat) ở mục 176.",
+    "prompt": "Trong phép thử định tính Peroxyd bằng thuốc thử kali dicromat (K2Cr2O7) trong môi trường acid sulfuric (phản ứng A), sản phẩm tạo thành và dung môi chiết là:",
+    "options": [
+      "Giải phóng iod có màu tím, được chiết bằng benzen",
+      "Tạo tủa vàng cromat, được chiết bằng cloroform",
+      "Tạo phức màu đỏ nâu bền vững trong môi trường nước mà không cần chiết",
+      "Tạo acid pecromic có màu xanh, được chiết bằng ether do acid này dễ bị phân hủy trong môi trường nước"
+    ],
+    "correctAnswers": [
+      "Tạo acid pecromic có màu xanh, được chiết bằng ether do acid này dễ bị phân hủy trong môi trường nước"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 423,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 93,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 66 (ghi chú ôn thi): Trích chi tiết cơ chế và khoảng pH (9 < pH < 11) trong bảng phân tích câu 174 \"Định tính Barbiturat\".",
+    "prompt": "Trong phép thử định tính Barbiturat theo DĐVN V (phản ứng với muối cobalt), những nhận định nào sau đây đúng?",
+    "options": [
+      "Dung dịch natri hydroxyd đóng vai trò tạo môi trường acid mạnh (pH < 3) để thủy phân vòng barbiturat",
+      "Dung dịch natri hydroxyd tạo môi trường kiềm có pH > 9 và < 11 cho phản ứng",
+      "Barbiturat hoàn toàn không tan trong alcol hoặc methanol nên phải dùng nước nóng để hòa tan",
+      "Barbiturat tạo phức với thuốc thử cobalt (II) acetat cho màu xanh tím",
+      "Phản ứng với cobalt (II) nitrat và calci clorid tạo phức chất khác phản ứng với cobalt (II) acetat do barbiturat có hydro ở nhóm NH không bị thay thế, nhưng cũng xuất hiện màu xanh và xanh tím"
+    ],
+    "correctAnswers": [
+      "Dung dịch natri hydroxyd tạo môi trường kiềm có pH > 9 và < 11 cho phản ứng",
+      "Barbiturat tạo phức với thuốc thử cobalt (II) acetat cho màu xanh tím",
+      "Phản ứng với cobalt (II) nitrat và calci clorid tạo phức chất khác phản ứng với cobalt (II) acetat do barbiturat có hydro ở nhóm NH không bị thay thế, nhưng cũng xuất hiện màu xanh và xanh tím"
+    ],
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 424,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 94,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 67 (ghi chú ôn thi): Biên soạn từ câu 177 'Chất chuẩn là gì?'.",
+    "prompt": "Trong hóa phân tích và chuẩn độ kiểm nghiệm thuốc, “chất chuẩn” được định nghĩa là:",
+    "options": [
+      "Chất chỉ thị màu để nhận biết điểm tương đương khi chuẩn độ",
+      "Dung môi khan dùng để hòa tan mẫu thử trong chuẩn độ acid–base",
+      "Chất được dùng để xác định nồng độ của dung dịch chuẩn",
+      "Chất mang tạp chất dùng để đối chiếu độ đục trong ống nghiệm"
+    ],
+    "correctAnswers": [
+      "Chất được dùng để xác định nồng độ của dung dịch chuẩn"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 425,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 95,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 67 (ghi chú ôn thi, tiếp trang 68): Tổng hợp từ mục \"? Dung môi làm tăng tính gì?\" và đầy đủ 3 mức hằng số điện môi ε (>50, <30, <10).",
+    "prompt": "Trong phản ứng acid–base ở môi trường khan, nhận định nào sau đây đúng về vai trò của dung môi và hằng số điện môi ε?",
+    "options": [
+      "Trong dung môi có ε > 50 (nước, formamid, DMSO), acid và base tồn tại chủ yếu dưới dạng ion tự do; khi ε < 30 (ethanol, aceton) tồn tại nhiều cặp ion",
+      "Trong dung môi có ε < 10 (benzen, cloroform, acid acetic), các chất tồn tại chủ yếu dưới dạng cặp ion; ε chỉ tác động mạnh khi phản ứng tạo các ion trái dấu",
+      "Dung môi có tính acid làm tăng tính acid của chất tan và làm ngắn bước nhảy pH",
+      "Hằng số điện môi ε quyết định màu sắc chỉ thị ngay cả khi phản ứng không tạo thành cặp ion",
+      "Solvat hóa chất tan giúp tạo cặp ion và làm tăng tính acid hoặc tính base của chất phân tích (dung môi acid làm tăng tính base; dung môi base làm tăng tính acid)"
+    ],
+    "correctAnswers": [
+      "Trong dung môi có ε > 50 (nước, formamid, DMSO), acid và base tồn tại chủ yếu dưới dạng ion tự do; khi ε < 30 (ethanol, aceton) tồn tại nhiều cặp ion",
+      "Trong dung môi có ε < 10 (benzen, cloroform, acid acetic), các chất tồn tại chủ yếu dưới dạng cặp ion; ε chỉ tác động mạnh khi phản ứng tạo các ion trái dấu",
+      "Solvat hóa chất tan giúp tạo cặp ion và làm tăng tính acid hoặc tính base của chất phân tích (dung môi acid làm tăng tính base; dung môi base làm tăng tính acid)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 426,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 96,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Chuyển từ câu gợi ý 179 tr.67 (PDF KNT(bản đủ): '179 Tạp chất trong thuốc do sự không mong muốn của nhà Sản xuất đúng hay sai').",
+    "prompt": "Về bản chất và quy định đối với tạp chất trong thuốc (Kiểm nghiệm độ tinh khiết), những phát biểu nào sau đây đúng?",
+    "options": [
+      "Tạp chất xuất hiện trong thuốc do sự không mong muốn của nhà sản xuất",
+      "Tạp chất được nhà sản xuất cố ý thêm vào để làm tăng độ ổn định của thuốc",
+      "Chế phẩm chứa tạp chất vượt quá giới hạn cho phép được xếp vào loại thuốc kém chất lượng",
+      "Tạp chất không có vai trò điều trị hay tá dược trong thuốc"
+    ],
+    "correctAnswers": [
+      "Tạp chất xuất hiện trong thuốc do sự không mong muốn của nhà sản xuất",
+      "Chế phẩm chứa tạp chất vượt quá giới hạn cho phép được xếp vào loại thuốc kém chất lượng",
+      "Tạp chất không có vai trò điều trị hay tá dược trong thuốc"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 427,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 97,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 68 (ghi chú ôn thi): Trích quy tắc chuẩn độ bằng chỉ thị đo thế trong môi trường khan.",
+    "prompt": "Khi dùng phương pháp chỉ thị đo thế để phát hiện điểm tương đương trong chuẩn độ môi trường khan, những phát biểu nào sau đây đúng?",
+    "options": [
+      "Cần trung hòa dung môi trước khi chuẩn độ và xử lý điện cực chỉ thị phù hợp",
+      "Không được trung hòa dung môi trước khi chuẩn độ để tránh làm sai lệch kết quả",
+      "Khi xác định điểm tương đương phải theo dõi sự thay đổi của điện thế, không phải của pH",
+      "Chỉ cần theo dõi sự thay đổi pH trực tiếp trên máy đo pH như trong dung dịch nước",
+      "Điện cực so sánh có thể là điện cực calomel hoặc bạc clorid; điện cực chỉ thị thường là điện cực thủy tinh"
+    ],
+    "correctAnswers": [
+      "Cần trung hòa dung môi trước khi chuẩn độ và xử lý điện cực chỉ thị phù hợp",
+      "Khi xác định điểm tương đương phải theo dõi sự thay đổi của điện thế, không phải của pH",
+      "Điện cực so sánh có thể là điện cực calomel hoặc bạc clorid; điện cực chỉ thị thường là điện cực thủy tinh"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 428,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 98,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 69 (ghi chú ôn thi, bảng bắt đầu từ trang 68): Trích bảng dung môi và dung dịch chuẩn định lượng acid yếu và base hữu cơ trong môi trường khan.",
+    "prompt": "Trong chuẩn độ acid–base ở môi trường khan, những phát biểu nào sau đây đúng về dung dịch chuẩn và cách pha chế?",
+    "options": [
+      "Khi pha dung dịch chuẩn acid percloric trong acid acetic khan từ HClO4 72% (kl/kl), phải thêm anhydrid acetic để loại nước và để 48 giờ trước khi dùng",
+      "Dung dịch chuẩn HClO4 pha từ HClO4 72% có thể sử dụng ngay lập tức mà không cần loại nước",
+      "Để chuẩn độ các acid yếu có thể dùng KOH trong methanol, metylat kim loại kiềm (Na, K) hoặc tetraalkyl amonium hydroxyd (tert-Bu4NOH)",
+      "Dung dịch chuẩn acid percloric pha trong 1,4-dioxan kém ổn định, dễ chuyển màu nâu khi bảo quản nên chỉ pha và sử dụng khi cần thiết",
+      "Dung dịch chuẩn kim loại kiềm gây sai số base cho điện cực thủy tinh khi chuẩn độ đo thế"
+    ],
+    "correctAnswers": [
+      "Khi pha dung dịch chuẩn acid percloric trong acid acetic khan từ HClO4 72% (kl/kl), phải thêm anhydrid acetic để loại nước và để 48 giờ trước khi dùng",
+      "Để chuẩn độ các acid yếu có thể dùng KOH trong methanol, metylat kim loại kiềm (Na, K) hoặc tetraalkyl amonium hydroxyd (tert-Bu4NOH)",
+      "Dung dịch chuẩn acid percloric pha trong 1,4-dioxan kém ổn định, dễ chuyển màu nâu khi bảo quản nên chỉ pha và sử dụng khi cần thiết",
+      "Dung dịch chuẩn kim loại kiềm gây sai số base cho điện cực thủy tinh khi chuẩn độ đo thế"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 429,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 99,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 69 (ghi chú ôn thi, phần chỉ thị màu ở trang 68): Tổng hợp bảng ứng dụng định lượng acid/base, tính chất dung môi và chỉ thị màu trong môi trường khan.",
+    "prompt": "Trong chuẩn độ acid–base ở môi trường khan, những phát biểu nào sau đây đúng về chất phân tích, dung môi và chất chỉ thị màu?",
+    "options": [
+      "Để phát hiện điểm tương đương bằng chỉ thị màu pH thường dùng tím tinh thể, tím metyl hoặc các chỉ thị màu hỗn hợp",
+      "Các chất hữu cơ có tính acid yếu như acid carboxylic, dẫn xuất enol, imid, sulfonamid, polyclorophenol, polynitrophenol thường được chuẩn độ bằng base trong dung môi base (pyridin, DMFA)",
+      "Các alcaloid và base nitơ tổng hợp thường được chuẩn độ bằng acid chuẩn trong dung môi acid (phổ biến nhất là acid acetic khan vì ít độc, rẻ tiền)",
+      "Anhydrid acetic cho bước nhảy thế ở điểm tương đương lớn hơn acid acetic nhưng dễ acetyl hóa amin bậc 1, bậc 2 (nhất là khi đun nóng), có tính oxy hóa mạnh và hút nước tự sinh acid acetic khan",
+      "Tert-butanol là dung môi không độc và rất bền nên được sử dụng phổ biến nhất thay cho acid acetic khan"
+    ],
+    "correctAnswers": [
+      "Để phát hiện điểm tương đương bằng chỉ thị màu pH thường dùng tím tinh thể, tím metyl hoặc các chỉ thị màu hỗn hợp",
+      "Các chất hữu cơ có tính acid yếu như acid carboxylic, dẫn xuất enol, imid, sulfonamid, polyclorophenol, polynitrophenol thường được chuẩn độ bằng base trong dung môi base (pyridin, DMFA)",
+      "Các alcaloid và base nitơ tổng hợp thường được chuẩn độ bằng acid chuẩn trong dung môi acid (phổ biến nhất là acid acetic khan vì ít độc, rẻ tiền)",
+      "Anhydrid acetic cho bước nhảy thế ở điểm tương đương lớn hơn acid acetic nhưng dễ acetyl hóa amin bậc 1, bậc 2 (nhất là khi đun nóng), có tính oxy hóa mạnh và hút nước tự sinh acid acetic khan"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 430,
+    "chapterId": 2,
+    "chapter": "Chương 2",
+    "chapterTitle": "Các phương pháp hóa học trong kiểm nghiệm thuốc",
+    "questionNumber": 100,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 69 (ghi chú ôn thi): Trích ưu nhược điểm đầy đủ của dung dịch chuẩn R4NOH trong bảng chuẩn độ môi trường khan.",
+    "prompt": "Khi sử dụng dung dịch chuẩn tetraalkyl amonium hydroxyd (R4NOH, thường dùng tert-Bu4NOH trong benzen–methanol) để chuẩn độ acid rất yếu trong môi trường khan, nhận định nào sau đây đúng?",
+    "options": [
+      "Pha chế mất nhiều thời gian và khó bảo quản do dễ phản ứng với CO2 của không khí",
+      "Có tính base yếu hơn hẳn dung dịch KOH trong methanol nên chỉ dùng chuẩn độ acid mạnh",
+      "R4NOH là base mạnh, mạnh hơn dung dịch hydroxyd kiềm như KOH nên chuẩn độ được các acid rất yếu",
+      "Bền vững hoàn toàn trong không khí, không phản ứng với CO2",
+      "Có độc tính do sử dụng dung môi benzen"
+    ],
+    "correctAnswers": [
+      "Pha chế mất nhiều thời gian và khó bảo quản do dễ phản ứng với CO2 của không khí",
+      "R4NOH là base mạnh, mạnh hơn dung dịch hydroxyd kiềm như KOH nên chuẩn độ được các acid rất yếu",
+      "Có độc tính do sử dụng dung môi benzen"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 431,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 30,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": false,
+    "warningNote": "Trang 30-31: câu dẫn bắt đầu ở cuối trang 30, phần 'là 451', bảng số liệu và đáp án tiếp nối ở đầu trang 31.",
+    "prompt": "Poldin methylsulphat có cực đại hấp thụ ở 257 nm. Chuẩn bị 5 dung dịch của nó trong methanol với nồng độ dưới đây và đo độ hấp thụ của mỗi dung dịch ở λ = 257 nm, cuvet 1 cm. Tính hệ số hấp thụ phân tử ε. Biết Mw của poldin sulfat là 451.\nC(mg/ml): 0,1 (A257 = 0,105); 0,2 (A257 = 0,207); 0,3 (A257 = 0,318); 0,4 (A257 = 0,420); 0,5 (A257 = 0,529).",
+    "options": [
+      "ε = 476",
+      "ε = 475",
+      "474",
+      "ε = 474",
+      "ε = 477"
+    ],
+    "correctAnswers": [
+      "474",
+      "ε = 474"
+    ],
+    "correctIndices": [
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 432,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 31,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 31: bảng đáp án tích Đúng cho 1,09 (10,9/10,0); nếu tính theo thời gian lưu hiệu chỉnh (10,9-1,9)/(10,0-1,9) thì kết quả là 1,11 (làm tròn 1,1).",
+    "prompt": "Khi chạy sắc ký của một hỗn hợp 2 chất A và B thu được thời gian lưu lần lượt là 10,0; 10,9. Một chất không lưu giữ qua cột ở 1,9 phút. Chiều rộng đáy pic A và B là 1,52 phút và 1,64 phút. Cho biết thể tích pha tĩnh Vs = 19 ml và thể tích pha động Vm = 62,6 ml. Hãy tính: Hệ số chọn lọc cho A và B",
+    "options": [
+      "1,09",
+      "Hệ số chọn lọc cho A và B là 1,09",
+      "Hệ số chọn lọc cho A và B là 1,1",
+      "Hệ số chọn lọc cho A và B là 1,3",
+      "Hệ số chọn lọc cho A và B là 1,2"
+    ],
+    "correctAnswers": [
+      "1,09",
+      "Hệ số chọn lọc cho A và B là 1,09"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 433,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 32,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 70 (ghi chú ôn thi): Biên soạn từ câu hỏi nhớ lại '? Cái gì mà đáp án là định tính, định lượng, độ tinh khiết ấy. Ứng dụng của pp quang phổ phân tử'.",
+    "prompt": "Các ứng dụng chính của phương pháp quang phổ phân tử trong kiểm nghiệm thuốc bao gồm:",
+    "options": [
+      "Định lượng",
+      "Thử độ tinh khiết",
+      "Định tính",
+      "Thử độ vô khuẩn",
+      "Thử độ rã viên nén"
+    ],
+    "correctAnswers": [
+      "Định lượng",
+      "Thử độ tinh khiết",
+      "Định tính"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 434,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 33,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 70 (ghi chú ôn thi): Tổng hợp từ ghi chú nguồn sáng UV–VIS ('Nguồn sáng cho vùng tử ngoại / khả kiến').",
+    "prompt": "Trong máy quang phổ UV–VIS, nguồn sáng được sử dụng cho vùng tử ngoại và vùng khả kiến lần lượt là:",
+    "options": [
+      "Vùng tử ngoại: đèn tungsten; Vùng khả kiến: đèn deuteri hoặc hydro",
+      "Vùng tử ngoại: đèn natri; Vùng khả kiến: đèn hồ quang xenon",
+      "Cả vùng tử ngoại và vùng khả kiến đều chỉ dùng đèn tungsten",
+      "Vùng tử ngoại: đèn deuteri hoặc hydro; Vùng khả kiến: đèn tungsten"
+    ],
+    "correctAnswers": [
+      "Vùng tử ngoại: đèn deuteri hoặc hydro; Vùng khả kiến: đèn tungsten"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 435,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 34,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 70 (ghi chú ôn thi): Trích giải thích cho mục '? Cách chọn bước sóng của UV – VIS'.",
+    "prompt": "Trong định lượng bằng phương pháp quang phổ UV–VIS, vì sao thường chọn bước sóng đo ứng với cực đại hấp thụ của chất phân tích?",
+    "options": [
+      "Vì tại cực đại hấp thụ độ hấp thụ quang luôn đạt giá trị bằng 1",
+      "Vì tại cực đại hấp thụ đường chuẩn có độ dốc lớn nhất, giúp sai số nồng độ là nhỏ nhất ứng với cùng một sai số mật độ quang",
+      "Vì tại cực đại hấp thụ không cần sử dụng mẫu trắng để đo đối chiếu",
+      "Vì cuvet thủy tinh chỉ cho ánh sáng vùng tử ngoại đi qua ở cực đại hấp thụ"
+    ],
+    "correctAnswers": [
+      "Vì tại cực đại hấp thụ đường chuẩn có độ dốc lớn nhất, giúp sai số nồng độ là nhỏ nhất ứng với cùng một sai số mật độ quang"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 436,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 35,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Chuyển từ câu gợi ý Đ/S tr.70 (PDF KNT(bản đủ): '? Dung dịch thử và dung dịch chuẩn trong UV – VIS như thế nào (Đ/S) -> đặc tính quang học như nhau').",
+    "prompt": "Trong phương pháp định lượng bằng quang phổ hấp thụ tử ngoại – khả kiến (UV–VIS) theo phương pháp so sánh, những yêu cầu nào sau đây đúng đối với dung dịch thử và dung dịch chuẩn?",
+    "options": [
+      "Nồng độ dung dịch thử và dung dịch chuẩn phải nằm trong khoảng tuyến tính tuân theo định luật Lambert–Beer",
+      "Dung dịch thử và dung dịch chuẩn được chuẩn bị trong cùng điều kiện dung môi, môi trường tương tự nhau và đo ở cùng bước sóng cực đại hấp thụ",
+      "Dung dịch thử và dung dịch chuẩn phải có đặc tính quang học hoàn toàn khác nhau",
+      "Dung dịch thử và dung dịch chuẩn phải có đặc tính quang học như nhau"
+    ],
+    "correctAnswers": [
+      "Nồng độ dung dịch thử và dung dịch chuẩn phải nằm trong khoảng tuyến tính tuân theo định luật Lambert–Beer",
+      "Dung dịch thử và dung dịch chuẩn được chuẩn bị trong cùng điều kiện dung môi, môi trường tương tự nhau và đo ở cùng bước sóng cực đại hấp thụ",
+      "Dung dịch thử và dung dịch chuẩn phải có đặc tính quang học như nhau"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 437,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 36,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 71 (ghi chú ôn thi): Trích lưu ý về ảnh hưởng của oxy hòa tan trong phép đo phổ huỳnh quang (tài liệu gốc gõ nhầm \"cường độ hòa tan\" thay vì \"cường độ huỳnh quang\").",
+    "prompt": "Trong phép đo quang phổ huỳnh quang, sự có mặt của oxy hòa tan trong dung dịch gây ảnh hưởng gì và cách xử lý là:",
+    "options": [
+      "Không ảnh hưởng đến kết quả đo quang phổ huỳnh quang",
+      "Làm tăng cường độ huỳnh quang; cần sục thêm oxy vào dung dịch trước khi đo",
+      "Gây tán xạ ánh sáng; cần loại bỏ bằng cách lọc qua màng thủy tinh xốp",
+      "Làm giảm cường độ huỳnh quang rất mạnh; cần loại bỏ bằng cách sục khí trơ qua dung dịch"
+    ],
+    "correctAnswers": [
+      "Làm giảm cường độ huỳnh quang rất mạnh; cần loại bỏ bằng cách sục khí trơ qua dung dịch"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 438,
+    "chapterId": 3,
+    "chapter": "Chương 3",
+    "chapterTitle": "Phương pháp quang phổ và hóa lý trong kiểm nghiệm thuốc",
+    "questionNumber": 37,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 71 (ghi chú ôn thi, lặp lại ở trang 72): Tài liệu ghi chú câu hỏi thi \"? Tính hệ số chọn lọc\" trong HPLC không kèm số liệu cụ thể; câu hỏi được chuẩn hóa theo công thức thông số sắc ký HPLC của DĐVN V.",
+    "prompt": "Trong sắc ký lỏng hiệu năng cao (HPLC), hệ số chọn lọc α giữa hai pic kế tiếp nhau (với tR2 > tR1) được xác định theo công thức nào và điều kiện để tách được hai pic là:",
+    "options": [
+      "α = k'2 / k'1 = (tR2 − t0) / (tR1 − t0), yêu cầu α > 1",
+      "α = (tR2 − tR1) / (W1 + W2), yêu cầu α = 0",
+      "α = tR1 / tR2, yêu cầu α < 1",
+      "α = (tR1 + tR2) / t0, yêu cầu α < 1"
+    ],
+    "correctAnswers": [
+      "α = k'2 / k'1 = (tR2 − t0) / (tR1 − t0), yêu cầu α > 1"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 439,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 49,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": false,
+    "warningNote": null,
+    "prompt": "Một chất kháng sinh chỉ có một chủng chỉ thị",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "correctAnswers": [
+      "Sai"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 440,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 50,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": false,
+    "warningNote": null,
+    "prompt": "Chất lượng của động vật thí nghiệm được dùng trong phép thử kiểm nghiệm thuốc thử trên động vật quyết định ... của phép thử.",
+    "options": [
+      "Độ chính xác",
+      "Độ thu hồi",
+      "Độ đặc hiệu",
+      "Độ lặp lại"
+    ],
+    "correctAnswers": [
+      "Độ chính xác"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 441,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 51,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": false,
+    "warningNote": "Trang 49 (ghi chú ôn thi): Toàn bộ thứ tự 10 bước và 4 phương án A–D được trích nguyên văn từ tài liệu (chỉ bổ sung ký hiệu B. bị thiếu ở dòng phương án thứ hai trong PDF).",
+    "prompt": "Thứ tự đúng của các bước nhuộm màu Gram (1. Làm tiêu bản mẫu cần nhuộm; 2. Cố định mẫu bằng ngọn lửa đèn cồn; 3. Dùng thuốc nhuộm kiềm tím tinh thể/gentian 1 phút; 4. Rửa nước tối đa 5 giây; 5. Thêm dung dịch Lugol 1 phút; 6. Rửa bằng rượu 10 giây; 7. Phủ ethanol 95% hoặc hỗn hợp aceton:ethanol 95% 5:1 khoảng 1 phút; 8. Rửa nước; 9. Nhuộm tiếp với safranin hoặc fuchsin; 10. Rửa qua nước, để khô) là:",
+    "options": [
+      "1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+      "1, 2, 5, 4, 3, 6, 7, 8, 9, 10",
+      "1, 2, 4, 5, 9, 6, 7, 8, 3, 10",
+      "1, 2, 5, 4, 9, 6, 7, 8, 3, 10"
+    ],
+    "correctAnswers": [
+      "1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 442,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 52,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 61 (ghi chú ôn thi): Câu 157 nêu đủ 4 phương án A–D (Chuột, Phổi, Thỏ, Ếch) nhưng không đánh dấu đáp án trong PDF; đáp án đúng là Phổi (thử nghiệm in vitro trên cơ quan cô lập).",
+    "prompt": "Đối tượng nào sau đây được dùng trong thử nghiệm in vitro?",
+    "options": [
+      "Chuột",
+      "Ếch",
+      "Phổi",
+      "Thỏ"
+    ],
+    "correctAnswers": [
+      "Phổi"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 443,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 53,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 61 (ghi chú ôn thi): Câu 161 nêu 3 bộ thông số tiệt trùng nhiệt khô; câu hỏi bổ sung các chế độ 170°C/1h và 160°C/2h chưa có trong ngân hàng web.",
+    "prompt": "Ngoài chế độ 180 °C trong 30 phút, các điều kiện nhiệt độ và thời gian nào sau đây đúng trong phương pháp tiệt trùng bằng nhiệt khô?",
+    "options": [
+      "160 °C trong 2 giờ",
+      "150 °C trong 1 giờ",
+      "170 °C trong 1 giờ",
+      "120 °C trong 30 phút",
+      "140 °C trong 30 phút"
+    ],
+    "correctAnswers": [
+      "160 °C trong 2 giờ",
+      "170 °C trong 1 giờ"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 444,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 54,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 62 (ghi chú ôn thi): Trích từ bảng quy trình DĐVN V ở mục 164 'Thử chất gây sốt' (lưu ý: trong bảng DĐVN V ghi rõ 3 ngày với âm tính và 3 tuần với dương tính).",
+    "prompt": "Trong phép thử chất gây sốt theo DĐVN V, phát biểu nào sau đây đúng về điều kiện chọn và loại trừ thỏ thí nghiệm?",
+    "options": [
+      "Có thể dùng lại thỏ có kết quả dương tính sau 3 ngày nếu thân nhiệt đã bình thường",
+      "Không dùng thỏ mới được thử chất gây sốt có kết quả âm tính trong vòng 3 ngày trước đó",
+      "Không dùng thỏ đã được thử chất gây sốt có kết quả dương tính trong vòng 3 tuần",
+      "Dùng thỏ trưởng thành, khỏe mạnh, cả 2 giống, cân nặng không dưới 1,5 kg",
+      "Cho thỏ ăn no và uống nước thoải mái trong suốt quá trình thử nghiệm"
+    ],
+    "correctAnswers": [
+      "Không dùng thỏ mới được thử chất gây sốt có kết quả âm tính trong vòng 3 ngày trước đó",
+      "Không dùng thỏ đã được thử chất gây sốt có kết quả dương tính trong vòng 3 tuần",
+      "Dùng thỏ trưởng thành, khỏe mạnh, cả 2 giống, cân nặng không dưới 1,5 kg"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 445,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 55,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 62 (ghi chú ôn thi, tiếp trang 63): Trích quy trình chuẩn bị dụng cụ, đo nhiệt độ và tiêm dung dịch thử ở mục 164 \"Thử chất gây sốt\".",
+    "prompt": "Trong phép thử chất gây sốt theo DĐVN V, quy định nào sau đây đúng về chuẩn bị dụng cụ, nhiệt kế và tiêm dung dịch thử?",
+    "options": [
+      "Tiêm nhanh dung dịch thử vào màng bụng thỏ với thể tích 20 ml/kg",
+      "Làm ấm dung dịch thử đến khoảng 38,5 °C rồi tiêm chậm vào tĩnh mạch tai thỏ trong không quá 4 phút với thể tích 0,5 – 10 ml/kg",
+      "Tất cả dụng cụ, bơm và kim tiêm phải được rửa sạch, tráng nước cất và sấy ở 250 °C trong 30 phút hoặc 200 °C trong 1 giờ",
+      "Nhiệt kế có độ chính xác 0,1 °C, được đưa vào trực tràng thỏ với độ sâu 5 cm (giống nhau giữa các thỏ)",
+      "Đưa nhiệt kế vào trực tràng thỏ với độ sâu 2 cm và không cần cố định độ sâu giống nhau"
+    ],
+    "correctAnswers": [
+      "Làm ấm dung dịch thử đến khoảng 38,5 °C rồi tiêm chậm vào tĩnh mạch tai thỏ trong không quá 4 phút với thể tích 0,5 – 10 ml/kg",
+      "Tất cả dụng cụ, bơm và kim tiêm phải được rửa sạch, tráng nước cất và sấy ở 250 °C trong 30 phút hoặc 200 °C trong 1 giờ",
+      "Nhiệt kế có độ chính xác 0,1 °C, được đưa vào trực tràng thỏ với độ sâu 5 cm (giống nhau giữa các thỏ)"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 446,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 56,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 62 (ghi chú ôn thi, tiếp trang 63): Trích quy định chi tiết về cân nặng, số lượng chuột và xử lý lặp lại trong mục 164 \"Thử độc tính bất thường\".",
+    "prompt": "Trong phép thử độc tính bất thường theo DĐVN V, quy định về động vật thí nghiệm và đánh giá kết quả nào sau đây đúng?",
+    "options": [
+      "Nếu có chuột chết trong 48 giờ, làm lại thử nghiệm với 10 chuột khác có cân nặng (19 ± 1) g",
+      "Lần đầu chỉ dùng 3 chuột nhắt trắng, cân nặng từ 50 g đến 100 g",
+      "Ở lần thử lại với 10 chuột, nếu có 1 chuột chết thì mẫu thử vẫn được coi là đạt",
+      "Ở lần thử lại với 10 chuột, sau 48 giờ nếu không có chuột nào chết thì mẫu thử đạt yêu cầu",
+      "Lần đầu dùng 5 chuột nhắt trắng khỏe mạnh, cân nặng 18 g đến 22 g, mỗi con 0,5 ml dung dịch thử"
+    ],
+    "correctAnswers": [
+      "Nếu có chuột chết trong 48 giờ, làm lại thử nghiệm với 10 chuột khác có cân nặng (19 ± 1) g",
+      "Ở lần thử lại với 10 chuột, sau 48 giờ nếu không có chuột nào chết thì mẫu thử đạt yêu cầu",
+      "Lần đầu dùng 5 chuột nhắt trắng khỏe mạnh, cân nặng 18 g đến 22 g, mỗi con 0,5 ml dung dịch thử"
+    ],
+    "correctIndices": [
+      0,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 447,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 57,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 62 (ghi chú ôn thi): Trích mục \"Thử nghiệm sơ bộ\" trong quy trình DĐVN V ở câu 164 \"Thử chất gây sốt\".",
+    "prompt": "Trong phép thử chất gây sốt theo DĐVN V, quy định về thử nghiệm sơ bộ đối với thỏ lần đầu tiên được dùng để thử chất gây sốt nào sau đây đúng?",
+    "options": [
+      "Không dùng những thỏ có nhiệt độ thay đổi quá 0,6 °C vào thử nghiệm chính thức",
+      "Tiến hành thử nghiệm sơ bộ ngay cả với những thỏ đã dùng thử chất gây sốt nhiều lần trước đó, và chỉ loại nếu nhiệt độ thay đổi quá 2,0 °C",
+      "Tiến hành trong vòng 1 đến 3 ngày trước khi kiểm tra mẫu thử",
+      "Tiêm tĩnh mạch tai 10 ml/kg thỏ dung dịch natri clorid 0,9% không có chất gây sốt đã làm ấm đến khoảng 38,5 °C",
+      "Ghi nhiệt độ thỏ bắt đầu ít nhất 90 phút trước khi tiêm và tiếp tục trong 3 giờ sau khi tiêm"
+    ],
+    "correctAnswers": [
+      "Không dùng những thỏ có nhiệt độ thay đổi quá 0,6 °C vào thử nghiệm chính thức",
+      "Tiến hành trong vòng 1 đến 3 ngày trước khi kiểm tra mẫu thử",
+      "Tiêm tĩnh mạch tai 10 ml/kg thỏ dung dịch natri clorid 0,9% không có chất gây sốt đã làm ấm đến khoảng 38,5 °C",
+      "Ghi nhiệt độ thỏ bắt đầu ít nhất 90 phút trước khi tiêm và tiếp tục trong 3 giờ sau khi tiêm"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 448,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 58,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 63 (ghi chú ôn thi): Trích điều kiện loại thỏ trước khi tiêm trong mục 164 'Thử chất gây sốt'.",
+    "prompt": "Trong phép thử chất gây sốt theo DĐVN V, khi theo dõi nhiệt độ trước khi tiêm (30 phút một lần, ít nhất 90 phút), KHÔNG dùng thỏ vào thử nghiệm nếu có đặc điểm nào sau đây?",
+    "options": [
+      "Thỏ có nhiệt độ ban đầu trong khoảng 38,5 °C – 39,2 °C",
+      "Thỏ có chênh lệch nhiệt độ > 0,2 °C giữa 2 lần ghi liên tiếp",
+      "Chênh lệch nhiệt độ giữa 2 lần ghi liên tiếp là 0,1 °C",
+      "Thỏ có nhiệt độ ban đầu cao hơn 39,8 °C hoặc thấp hơn 38 °C",
+      "Nhiệt độ ban đầu của 3 thỏ trong cùng nhóm khác nhau quá 1 °C"
+    ],
+    "correctAnswers": [
+      "Thỏ có chênh lệch nhiệt độ > 0,2 °C giữa 2 lần ghi liên tiếp",
+      "Thỏ có nhiệt độ ban đầu cao hơn 39,8 °C hoặc thấp hơn 38 °C",
+      "Nhiệt độ ban đầu của 3 thỏ trong cùng nhóm khác nhau quá 1 °C"
+    ],
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 449,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 59,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 63 (ghi chú ôn thi): Trích ngưỡng đánh giá tổng đáp ứng nhóm 3 thỏ lần đầu (Bảng 13.4 DĐVN V) ở cuối mục 164.",
+    "prompt": "Trong phép thử chất gây sốt theo DĐVN V trên nhóm 3 thỏ đầu tiên, mẫu thử ĐẠT yêu cầu ngay ở lần thử đầu khi tổng đáp ứng tăng thân nhiệt của 3 thỏ:",
+    "options": [
+      "Vượt quá 1,15 °C đến 2,65 °C",
+      "Không vượt quá 1,15 °C",
+      "Lớn hơn 2,65 °C",
+      "Không vượt quá 2,80 °C"
+    ],
+    "correctAnswers": [
+      "Không vượt quá 1,15 °C"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 450,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 60,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 63 (ghi chú ôn thi): Trích định nghĩa \"nhiệt độ ban đầu\", \"đáp ứng\" và đầy đủ các ngưỡng lặp lại/không đạt của Bảng 13.4 trong câu 164.",
+    "prompt": "Trong phép thử chất gây sốt theo DĐVN V (mục theo dõi nhiệt độ và đánh giá kết quả theo Bảng 13.4), những quy định nào sau đây đúng?",
+    "options": [
+      "Ở lần thử thứ 2 (tổng 6 thỏ): mẫu thử đạt nếu tổng đáp ứng không quá 2,80 °C; nếu vượt quá 2,80 °C đến 4,30 °C thì tiếp tục thử lại lần 3",
+      "Nếu chênh lệch giữa nhiệt độ tối đa và nhiệt độ ban đầu là âm thì phải cộng thêm vào tổng đáp ứng của các thỏ khác",
+      "Ở lần thử đầu tiên trên nhóm 3 thỏ: nếu tổng đáp ứng lớn hơn 2,65 °C thì mẫu thử không đạt yêu cầu",
+      "“Nhiệt độ ban đầu” của mỗi thỏ là trung bình của 2 giá trị nhiệt độ ghi được cách nhau 30 phút trong khoảng 40 phút ngay trước khi tiêm; nếu chênh lệch đáp ứng là âm thì coi đáp ứng bằng 0",
+      "Ở lần thử đầu tiên trên nhóm 3 thỏ: nếu tổng đáp ứng vượt quá 1,15 °C đến 2,65 °C thì phải lặp lại phép thử trên nhóm 3 thỏ khác"
+    ],
+    "correctAnswers": [
+      "Ở lần thử thứ 2 (tổng 6 thỏ): mẫu thử đạt nếu tổng đáp ứng không quá 2,80 °C; nếu vượt quá 2,80 °C đến 4,30 °C thì tiếp tục thử lại lần 3",
+      "Ở lần thử đầu tiên trên nhóm 3 thỏ: nếu tổng đáp ứng lớn hơn 2,65 °C thì mẫu thử không đạt yêu cầu",
+      "“Nhiệt độ ban đầu” của mỗi thỏ là trung bình của 2 giá trị nhiệt độ ghi được cách nhau 30 phút trong khoảng 40 phút ngay trước khi tiêm; nếu chênh lệch đáp ứng là âm thì coi đáp ứng bằng 0",
+      "Ở lần thử đầu tiên trên nhóm 3 thỏ: nếu tổng đáp ứng vượt quá 1,15 °C đến 2,65 °C thì phải lặp lại phép thử trên nhóm 3 thỏ khác"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 451,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 61,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 63 (ghi chú ôn thi, bảng bắt đầu từ trang 62): Trích các đường dùng và tốc độ tiêm ở mục 164 \"Thử độc tính bất thường\".",
+    "prompt": "Trong phép thử độc tính bất thường theo DĐVN V, quy định về các đường đưa dung dịch thử vào chuột nhắt trắng nào sau đây đúng?",
+    "options": [
+      "Tiêm tĩnh mạch đuôi với tốc độ hằng định trong 15 giây đến 30 giây",
+      "Tiêm dưới da vào một chỗ ở lưng hoặc bụng",
+      "Tiêm tĩnh mạch tai với tốc độ chậm trong 4 phút",
+      "Tiêm trong màng bụng: tiêm qua lớp da bụng vào thẳng hốc bụng chuột",
+      "Cho uống bằng một kim cong đầu tù hoặc dụng cụ thích hợp, đảm bảo đưa thuốc vào trong thực quản hoặc dạ dày"
+    ],
+    "correctAnswers": [
+      "Tiêm tĩnh mạch đuôi với tốc độ hằng định trong 15 giây đến 30 giây",
+      "Tiêm dưới da vào một chỗ ở lưng hoặc bụng",
+      "Tiêm trong màng bụng: tiêm qua lớp da bụng vào thẳng hốc bụng chuột",
+      "Cho uống bằng một kim cong đầu tù hoặc dụng cụ thích hợp, đảm bảo đưa thuốc vào trong thực quản hoặc dạ dày"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 452,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 62,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 64 (ghi chú ôn thi): Trích từ ghi chú dưới câu 165 ('TB sinh dưỡng: 60 độ : 20-30 phút').",
+    "prompt": "Trong tiệt trùng vi sinh vật, đa số tế bào sinh dưỡng của vi khuẩn đã bị tiêu diệt ở ngưỡng nhiệt độ và thời gian tối thiểu nào sau đây (so với bào tử cần 120 °C trong 30 – 40 phút)?",
+    "options": [
+      "180 °C trong 30 phút",
+      "37 °C trong 15 phút",
+      "120 °C trong 30 – 40 phút",
+      "60 °C trong 20 – 30 phút"
+    ],
+    "correctAnswers": [
+      "60 °C trong 20 – 30 phút"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 453,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 63,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 64 (ghi chú ôn thi): Trích chi tiết đo vùng ức chế và thời gian tiền khuếch tán ở mục 166 'Đường kính vùng ức chế Vi khuẩn'.",
+    "prompt": "Khi định lượng kháng sinh bằng phương pháp khuếch tán trên đĩa thạch, quy định nào sau đây đúng về đo đường kính vùng ức chế và giai đoạn tiền khuếch tán?",
+    "options": [
+      "Thực hiện giai đoạn tiền khuếch tán ở nhiệt độ phòng trong 2 giờ (riêng colistin, polymyxin B là 3 – 4 giờ)",
+      "Sau giai đoạn tiền khuếch tán, ủ các đĩa thử ở nhiệt độ thích hợp trong 16 – 18 giờ",
+      "Không thực hiện tiền khuếch tán mà ủ ngay trong tủ ấm 48 giờ",
+      "Đo đường kính vùng ức chế bằng thước đo có độ chính xác đến 0,1 mm",
+      "Đo đường kính vùng ức chế với độ chính xác đến 1 cm"
+    ],
+    "correctAnswers": [
+      "Thực hiện giai đoạn tiền khuếch tán ở nhiệt độ phòng trong 2 giờ (riêng colistin, polymyxin B là 3 – 4 giờ)",
+      "Sau giai đoạn tiền khuếch tán, ủ các đĩa thử ở nhiệt độ thích hợp trong 16 – 18 giờ",
+      "Đo đường kính vùng ức chế bằng thước đo có độ chính xác đến 0,1 mm"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 454,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 64,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 64 (ghi chú ôn thi): Trích danh sách 3 chủng vi sinh vật chỉ thị dưới câu 166 'Trong thử giới hạn VSV...'.",
+    "prompt": "Trong thử giới hạn vi sinh vật, các chủng vi sinh vật chỉ thị lần lượt đại diện cho vi khuẩn Gram (+), vi khuẩn Gram (-) và vi nấm là:",
+    "options": [
+      "Pseudomonas aeruginosa, Vibrio cholerae và Micrococcus",
+      "Staphylococcus aureus, Escherichia coli và Candida albicans",
+      "Escherichia coli, Staphylococcus aureus và Candida albicans",
+      "Staphylococcus albus, Bacillus subtilis và Pseudomonas aeruginosa"
+    ],
+    "correctAnswers": [
+      "Staphylococcus aureus, Escherichia coli và Candida albicans"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 455,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 65,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 64 (ghi chú ôn thi): Trích từ câu 168 'Sắp xếp thứ tự các pha phát triển'.",
+    "prompt": "Trong môi trường nuôi cấy tĩnh, sự phát triển của vi khuẩn theo thời gian tuân theo thứ tự 4 pha nào sau đây?",
+    "options": [
+      "Pha lag → Pha logarit → Pha ổn định → Pha tử vong",
+      "Pha ổn định → Pha logarit → Pha lag → Pha tử vong",
+      "Pha lag → Pha ổn định → Pha logarit → Pha tử vong",
+      "Pha logarit → Pha lag → Pha ổn định → Pha tử vong"
+    ],
+    "correctAnswers": [
+      "Pha lag → Pha logarit → Pha ổn định → Pha tử vong"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 456,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 66,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 64 (ghi chú ôn thi): Trích phần sắc tố khuẩn lạc đặc trưng ở mục 168.",
+    "prompt": "Trên môi trường nuôi cấy đặc, đặc điểm màu sắc sắc tố khuẩn lạc của các vi khuẩn nào sau đây đúng?",
+    "options": [
+      "Pseudomonas aeruginosa: màu xanh",
+      "Staphylococcus aureus: màu vàng",
+      "Staphylococcus albus: màu đen",
+      "Pseudomonas aeruginosa: màu trắng đục",
+      "Micrococcus: màu hồng"
+    ],
+    "correctAnswers": [
+      "Pseudomonas aeruginosa: màu xanh",
+      "Staphylococcus aureus: màu vàng",
+      "Micrococcus: màu hồng"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 457,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 67,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 64 (ghi chú ôn thi): Trích từ mục 166 phần vi sinh vật chỉ thị (PDF gõ nhầm \"100ml/ tế bào\", đã chuẩn hóa theo DĐVN V thành \"100 tế bào/ml\").",
+    "prompt": "Khi chuẩn bị các chủng vi sinh vật chỉ thị để kiểm tra chất ức chế trong phép thử giới hạn vi sinh vật, thời gian nuôi cấy thích hợp đối với vi khuẩn và vi nấm lần lượt là bao nhiêu (trước khi pha thành nhũ dịch khoảng 100 tế bào/ml)?",
+    "options": [
+      "Cả vi khuẩn và vi nấm đều nuôi cấy trong 7 ngày",
+      "Vi khuẩn: 4 – 6 giờ; Vi nấm: 12 – 18 giờ",
+      "Vi khuẩn: 24 – 48 giờ; Vi nấm: 18 – 24 giờ",
+      "Vi khuẩn: 18 – 24 giờ; Vi nấm: 24 – 48 giờ"
+    ],
+    "correctAnswers": [
+      "Vi khuẩn: 18 – 24 giờ; Vi nấm: 24 – 48 giờ"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 458,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 68,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 65 (ghi chú ôn thi): Trích từ câu 170 'Khuẩn lạc của vi khuẩn thì như thế nào so với khuẩn lạc của vi nấm (nhỏ hơn)'.",
+    "prompt": "So với khuẩn lạc của vi nấm trên môi trường đặc, khuẩn lạc của vi khuẩn có đặc điểm kích thước như thế nào?",
+    "options": [
+      "Lớn hơn khuẩn lạc của vi nấm",
+      "Phát triển thành hệ sợi tơ lớn gấp nhiều lần vi nấm",
+      "Nhỏ hơn khuẩn lạc của vi nấm",
+      "Luôn bằng kích thước khuẩn lạc của vi nấm"
+    ],
+    "correctAnswers": [
+      "Nhỏ hơn khuẩn lạc của vi nấm"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 459,
+    "chapterId": 4,
+    "chapter": "Chương 4",
+    "chapterTitle": "Phương pháp sinh học và kiểm nghiệm vi sinh vật",
+    "questionNumber": 69,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 65 (ghi chú ôn thi): Trích từ mục '? sinh sản của vi khuẩn' và kích thước tế bào vi khuẩn.",
+    "prompt": "Phát biểu nào sau đây đúng về hình thức sinh sản và kích thước tế bào của vi khuẩn?",
+    "options": [
+      "Một số vi khuẩn tạo bào tử và mỗi tế bào vi khuẩn chỉ tạo một bào tử",
+      "Mỗi tế bào vi khuẩn thường tạo ra nhiều bào tử để sinh sản hữu tính",
+      "Vi khuẩn sinh sản cả vô tính và hữu tính bằng nảy chồi",
+      "Vi khuẩn chỉ sinh sản vô tính bằng cách phân đôi tế bào",
+      "Đường kính tế bào vi khuẩn phần lớn từ 0,2 – 2,0 µm, chiều dài từ 2 – 8 µm"
+    ],
+    "correctAnswers": [
+      "Một số vi khuẩn tạo bào tử và mỗi tế bào vi khuẩn chỉ tạo một bào tử",
+      "Vi khuẩn chỉ sinh sản vô tính bằng cách phân đôi tế bào",
+      "Đường kính tế bào vi khuẩn phần lớn từ 0,2 – 2,0 µm, chiều dài từ 2 – 8 µm"
+    ],
+    "correctIndices": [
+      0,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 460,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 40,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 54 (ghi chú ôn thi): Câu 132 trong PDF chỉ nêu đề 'Điều kiện bảo quản thuốc bột đông khô?' mà không có đáp án kèm theo; đáp án và phương án nhiễu được soạn theo quy chuẩn DĐVN V.",
+    "prompt": "Điều kiện bảo quản chung đối với thuốc bột đông khô (thường là thuốc tiêm đông khô hoặc chế phẩm dễ hút ẩm) là:",
+    "options": [
+      "Bảo quản trong đồ đựng hở, thoáng khí ở nhiệt độ 30 – 40 °C",
+      "Ngâm trực tiếp lọ thuốc trong nước ấm trước khi lưu trữ",
+      "Bảo quản trong đồ đựng kín (lọ hàn kín hoặc nút kín), tránh ánh sáng, ở nơi khô mát hoặc nhiệt độ lạnh theo quy định chuyên luận riêng",
+      "Bảo quản ở độ ẩm tương đối 75 – 100% để tránh mất nước kết tinh"
+    ],
+    "correctAnswers": [
+      "Bảo quản trong đồ đựng kín (lọ hàn kín hoặc nút kín), tránh ánh sáng, ở nơi khô mát hoặc nhiệt độ lạnh theo quy định chuyên luận riêng"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 461,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 41,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 54 (ghi chú ôn thi): Trích từ câu 133 '? Đúng sai về số rây xác định bột' (phạm vi áp dụng phép thử độ mịn).",
+    "prompt": "Theo DĐVN V, nếu không có chỉ dẫn khác, phép thử độ mịn bằng rây được áp dụng cho các loại thuốc bột nào sau đây?",
+    "options": [
+      "Chỉ áp dụng cho thuốc cốm sủi bọt",
+      "Các thuốc bột dùng để đắp",
+      "Chỉ áp dụng riêng cho thuốc bột đơn dùng đường uống",
+      "Các thuốc bột dùng để pha chế thuốc dùng cho mắt, tai",
+      "Tất cả thuốc bột kép"
+    ],
+    "correctAnswers": [
+      "Các thuốc bột dùng để đắp",
+      "Các thuốc bột dùng để pha chế thuốc dùng cho mắt, tai",
+      "Tất cả thuốc bột kép"
+    ],
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 462,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 42,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 55 (ghi chú ôn thi): Trích từ bảng cách thử độ mịn thuốc bột ở mục 133. (Lưu ý: PDF/giáo trình & DĐVN IV ghi 50 – 100 g; DĐVN V Phụ lục 3.5 mở rộng thành 25 – 100 g.)",
+    "prompt": "Khi thử độ mịn thuốc bột theo giáo trình Kiểm nghiệm thuốc / DĐVN, lượng bột cân và thời gian lắc rây tối thiểu tương ứng với bột thô/nửa thô và bột nửa mịn/mịn/rất mịn là:",
+    "options": [
+      "Bột thô lấy 10 g lắc 10 phút; bột mịn lấy 100 g lắc 60 phút",
+      "Bột thô hoặc nửa thô: lấy 50 – 100 g, lắc ít nhất 20 phút; Bột nửa mịn, mịn hay rất mịn: lấy không quá 25 g, lắc ít nhất 30 phút",
+      "Bột thô hoặc nửa thô: lấy không quá 25 g, lắc ít nhất 30 phút; Bột nửa mịn, mịn hay rất mịn: lấy 50 – 100 g, lắc ít nhất 20 phút",
+      "Cả hai nhóm đều lấy 50 g bột và lắc rây trong 15 phút"
+    ],
+    "correctAnswers": [
+      "Bột thô hoặc nửa thô: lấy 50 – 100 g, lắc ít nhất 20 phút; Bột nửa mịn, mịn hay rất mịn: lấy không quá 25 g, lắc ít nhất 30 phút"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 463,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 43,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 55 (ghi chú ôn thi): Trích tiêu chuẩn đạt độ mịn khi dùng 1 rây và 2 rây trong mục 133.",
+    "prompt": "Theo DĐVN V, thuốc bột đạt tiêu chuẩn về độ mịn khi thử qua rây nếu đáp ứng điều kiện nào sau đây?",
+    "options": [
+      "Khi quy định dùng 2 rây: không được có dưới 95% khối lượng thuốc bột qua rây có số rây cao hơn",
+      "Khi quy định dùng 2 rây: không được dưới 80% khối lượng thuốc bột qua rây có số rây thấp hơn",
+      "Khi quy định dùng 1 rây: không được quá 40% khối lượng thuốc bột qua được cỡ rây đó",
+      "Khi quy định dùng 2 rây: không được quá 40% khối lượng thuốc bột qua rây có số rây thấp hơn",
+      "Khi quy định dùng 1 rây: không được có dưới 97% khối lượng thuốc bột qua được cỡ rây đó"
+    ],
+    "correctAnswers": [
+      "Khi quy định dùng 2 rây: không được có dưới 95% khối lượng thuốc bột qua rây có số rây cao hơn",
+      "Khi quy định dùng 2 rây: không được quá 40% khối lượng thuốc bột qua rây có số rây thấp hơn",
+      "Khi quy định dùng 1 rây: không được có dưới 97% khối lượng thuốc bột qua được cỡ rây đó"
+    ],
+    "correctIndices": [
+      0,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 464,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 44,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 55 (ghi chú ôn thi): Trích từ mục 134 \"Phân loại độ bột mịn\" (bổ sung 2 cỡ bột 180/125 và 125/90 chưa có đáp án đúng trong ngân hàng web).",
+    "prompt": "Theo phân loại cỡ bột theo số rây (µm) trong DĐVN V, ký hiệu quy định của “Bột mịn” và “Bột rất mịn” lần lượt là:",
+    "options": [
+      "Bột mịn (355/180) và Bột rất mịn (180/125)",
+      "Bột mịn (180/125) và Bột rất mịn (130/90)",
+      "Bột mịn (250/125) và Bột rất mịn (100/90)",
+      "Bột mịn (180/125) và Bột rất mịn (125/90)"
+    ],
+    "correctAnswers": [
+      "Bột mịn (180/125) và Bột rất mịn (125/90)"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 465,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 45,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 56 (ghi chú ôn thi): Trích chính xác quy định về thử độ rã và độ hòa tan của thuốc nang giải phóng đặc biệt ở mục 135.",
+    "prompt": "Đối với thuốc nang giải phóng hoạt chất đặc biệt theo DĐVN V, yêu cầu về phép thử “Độ rã” và “Độ hòa tan” là:",
+    "options": [
+      "Bắt buộc thử “Độ rã” và miễn thử “Độ hòa tan”",
+      "Riêng “Độ rã” không phải thử và bắt buộc thử “Độ hòa tan” theo yêu cầu riêng của từng chuyên luận",
+      "Không phải thử cả “Độ rã” lẫn “Độ hòa tan”",
+      "Bắt buộc thử cả “Độ rã” và “Độ hòa tan” ở mọi trường hợp"
+    ],
+    "correctAnswers": [
+      "Riêng “Độ rã” không phải thử và bắt buộc thử “Độ hòa tan” theo yêu cầu riêng của từng chuyên luận"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 466,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 46,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 56 (ghi chú ôn thi): Trích đầy đủ nội dung câu 140 'Đ/S kiểm nghiệm độ trong thuốc tiêm'.",
+    "prompt": "Khi kiểm nghiệm độ trong và giới hạn tiểu phân của thuốc tiêm, thuốc tiêm truyền theo DĐVN V, những phát biểu nào sau đây đúng?",
+    "options": [
+      "Dung dịch để tiêm khi kiểm tra bằng mắt thường ở điều kiện quy định phải trong và hầu như không có tạp cơ học",
+      "Nhũ tương để tiêm phải không thấy dấu hiệu của sự tách lớp",
+      "Hỗn dịch để tiêm có thể lắng cặn nhưng phải phân tán ngay khi lắc đều và giữ được sự đồng đều khi lấy đủ liều ra khỏi ống thuốc tiêm",
+      "Dung dịch thuốc tiêm truyền tĩnh mạch có liều truyền từ 100 ml trở lên phải đáp ứng yêu cầu về giới hạn kích thước và số lượng các tiểu phân",
+      "Dung dịch thuốc tiêm truyền tĩnh mạch từ 100 ml trở lên được phép chứa tiểu phân lớn miễn là lắc đều trước khi truyền"
+    ],
+    "correctAnswers": [
+      "Dung dịch để tiêm khi kiểm tra bằng mắt thường ở điều kiện quy định phải trong và hầu như không có tạp cơ học",
+      "Nhũ tương để tiêm phải không thấy dấu hiệu của sự tách lớp",
+      "Hỗn dịch để tiêm có thể lắng cặn nhưng phải phân tán ngay khi lắc đều và giữ được sự đồng đều khi lấy đủ liều ra khỏi ống thuốc tiêm",
+      "Dung dịch thuốc tiêm truyền tĩnh mạch có liều truyền từ 100 ml trở lên phải đáp ứng yêu cầu về giới hạn kích thước và số lượng các tiểu phân"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 467,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 47,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 56 (ghi chú ôn thi): Trích từ câu 141 'Thử độ trong (Đ/S)' về hỗn dịch nhỏ mắt và Phụ lục 11.8 phần B DĐVN V.",
+    "prompt": "Theo DĐVN V (mục Thử độ trong và Phụ lục 11.8 phần B), những phát biểu nào sau đây đúng?",
+    "options": [
+      "Thuốc nhỏ mắt dạng hỗn dịch tuyệt đối không được lắng đọng trong mọi điều kiện bảo quản",
+      "Tiểu phân trong thuốc tiêm và thuốc tiêm truyền là các hạt nhỏ không hòa tan, linh động, không phải là bọt khí, có nguồn gốc ngẫu nhiên từ bên ngoài",
+      "Thuốc nhỏ mắt dạng hỗn dịch có thể lắng đọng, nhưng khi lắc phải phân tán dễ dàng và đồng nhất trong toàn khối",
+      "Bọt khí sinh ra khi lắc cũng được tính là tiểu phân không hòa tan theo Phụ lục 11.8 phần B",
+      "Độ trong của dung dịch được xác định bằng cách so sánh các dung dịch đó với các hỗn dịch mẫu đối chiếu"
+    ],
+    "correctAnswers": [
+      "Tiểu phân trong thuốc tiêm và thuốc tiêm truyền là các hạt nhỏ không hòa tan, linh động, không phải là bọt khí, có nguồn gốc ngẫu nhiên từ bên ngoài",
+      "Thuốc nhỏ mắt dạng hỗn dịch có thể lắng đọng, nhưng khi lắc phải phân tán dễ dàng và đồng nhất trong toàn khối",
+      "Độ trong của dung dịch được xác định bằng cách so sánh các dung dịch đó với các hỗn dịch mẫu đối chiếu"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 468,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 48,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 56 (ghi chú ôn thi): Trích nguyên định nghĩa ở câu 138 \"Đ/S viên phân tán trong nước\" (đính chính sự mâu thuẫn \"Hòa tan trong nước\" ở câu #201 của ngân hàng web).",
+    "prompt": "Theo DĐVN V, “viên nén phân tán trong nước” được mô tả đúng là:",
+    "options": [
+      "Viên nén bao tan trong ruột, không rã và không phân tán trong nước",
+      "Viên nén không bao, phân tán trong nước thành các tiểu phân (tạo thành hỗn dịch)",
+      "Viên nén bao phim, hòa tan hoàn toàn trong nước tạo dung dịch trong suốt",
+      "Viên nén không bao, phản ứng sủi bọt mạnh giải phóng khí CO2 khi gặp nước"
+    ],
+    "correctAnswers": [
+      "Viên nén không bao, phân tán trong nước thành các tiểu phân (tạo thành hỗn dịch)"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 469,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 49,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 56 (ghi chú ôn thi): Trích đầy đủ 5 loại chế phẩm dùng để tiêm ở câu 139 (ngân hàng web #196 bị thiếu Thuốc bột dùng tiêm hoặc truyền và Thuốc cấy).",
+    "prompt": "Theo DĐVN V, các chế phẩm dùng để tiêm (thuốc tiêm và thuốc tiêm truyền) bao gồm những loại nào sau đây?",
+    "options": [
+      "Thuốc cấy",
+      "Thuốc viên nén dùng đường uống",
+      "Thuốc bột dùng tiêm hoặc truyền",
+      "Dung dịch đậm đặc dùng tiêm hoặc truyền",
+      "Thuốc tiêm và Thuốc tiêm truyền"
+    ],
+    "correctAnswers": [
+      "Thuốc cấy",
+      "Thuốc bột dùng tiêm hoặc truyền",
+      "Dung dịch đậm đặc dùng tiêm hoặc truyền",
+      "Thuốc tiêm và Thuốc tiêm truyền"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 470,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 50,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 57 (ghi chú ôn thi): Trích quy trình và đánh giá kết quả trong mục 150 \"Tiến hành thử độ rã viên nén\" (lưu ý PDF ghi \"dưới hai viên chưa rã hết\", chuẩn hóa theo DĐVN V Phụ lục 11.6 là 1 hoặc 2 viên).",
+    "prompt": "Khi tiến hành thử độ rã viên nén, viên nang theo DĐVN V, những quy định nào sau đây đúng?",
+    "options": [
+      "Mẫu thử đạt khi không còn cặn (trừ mảnh vỏ nang hoặc vỏ bao không tan) trên mặt lưới hoặc dính mặt dưới đĩa đậy; nếu còn cặn thì chỉ là khối mềm không có nhân khô rắn",
+      "Nếu trong 6 viên thử lần đầu còn 1 hoặc 2 viên chưa rã hết thì thử lại trên 12 viên; đạt yêu cầu khi ít nhất 16 trong số 18 viên thử đạt độ rã",
+      "Nhiệt độ môi trường thử độ rã được duy trì ở 25 ± 2 °C",
+      "Nếu ở lần đầu có 1 viên chưa rã hết thì kết luận ngay chế phẩm không đạt độ rã",
+      "Nhiệt độ của môi trường thử phải đạt 37 ± 0,5 °C"
+    ],
+    "correctAnswers": [
+      "Mẫu thử đạt khi không còn cặn (trừ mảnh vỏ nang hoặc vỏ bao không tan) trên mặt lưới hoặc dính mặt dưới đĩa đậy; nếu còn cặn thì chỉ là khối mềm không có nhân khô rắn",
+      "Nếu trong 6 viên thử lần đầu còn 1 hoặc 2 viên chưa rã hết thì thử lại trên 12 viên; đạt yêu cầu khi ít nhất 16 trong số 18 viên thử đạt độ rã",
+      "Nhiệt độ của môi trường thử phải đạt 37 ± 0,5 °C"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 471,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 51,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 57 (ghi chú ôn thi): Trích quy cách lấy mẫu thử độ hòa tan từ phần diễn giải dưới câu 151.",
+    "prompt": "Trong phép thử độ hòa tan theo DĐVN V, quy định về thời gian lấy mẫu, vị trí hút mẫu và bù thể tích môi trường nào sau đây đúng?",
+    "options": [
+      "Cho phép chênh lệch thời gian lấy mẫu so với thời gian quy định là ± 2%",
+      "Vị trí hút mẫu phải đặt sát đáy bình và cách thành bình tối đa 2 mm",
+      "Cho phép chênh lệch thời gian lấy mẫu lên đến ± 15%",
+      "Trừ trường hợp phân tích tự động liên tục hoặc lấy mẫu một lần, phải bù thể tích môi trường hòa tan bằng thể tích đã lấy ở 37 ± 0,5 °C (hoặc dùng phép tính hiệu chỉnh)",
+      "Vị trí hút mẫu nằm ở khoảng giữa bề mặt môi trường hòa tan và mặt trên của giỏ quay (hoặc cạnh trên cánh khuấy), cách thành bình ít nhất 10 mm"
+    ],
+    "correctAnswers": [
+      "Cho phép chênh lệch thời gian lấy mẫu so với thời gian quy định là ± 2%",
+      "Trừ trường hợp phân tích tự động liên tục hoặc lấy mẫu một lần, phải bù thể tích môi trường hòa tan bằng thể tích đã lấy ở 37 ± 0,5 °C (hoặc dùng phép tính hiệu chỉnh)",
+      "Vị trí hút mẫu nằm ở khoảng giữa bề mặt môi trường hòa tan và mặt trên của giỏ quay (hoặc cạnh trên cánh khuấy), cách thành bình ít nhất 10 mm"
+    ],
+    "correctIndices": [
+      0,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 472,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 52,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 57 (ghi chú ôn thi): Biên soạn từ câu 149 \"Đ/S thời gian thử độ rã\" và định nghĩa ở mục 143.",
+    "prompt": "Trong phép thử độ rã viên nén và viên nang theo DĐVN V, thời gian thử độ rã được quy định như thế nào?",
+    "options": [
+      "Cố định là 1 giờ cho tất cả các loại viên nén và viên nang",
+      "Phụ thuộc từng dạng bào chế và thực hiện trong thời gian nhất định đã được quy định riêng ở từng chuyên luận",
+      "Cố định là 2 giờ cho tất cả các loại viên nén và viên nang",
+      "Không phụ thuộc vào thời gian và không quy định trong chuyên luận riêng"
+    ],
+    "correctAnswers": [
+      "Phụ thuộc từng dạng bào chế và thực hiện trong thời gian nhất định đã được quy định riêng ở từng chuyên luận"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 473,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 53,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 58 (ghi chú ôn thi): Trích từ câu 154 'Đúng sai về thử độ hòa tan' (chỉ số Q).",
+    "prompt": "Trong phép thử độ hòa tan theo DĐVN V, “chỉ số Q” dùng để chỉ đại lượng nào sau đây?",
+    "options": [
+      "Số viên tối đa được phép chưa rã hết khi thử độ rã",
+      "Tốc độ quay của giỏ quay hoặc cánh khuấy (vòng/phút)",
+      "Nhiệt độ tiêu chuẩn của môi trường hòa tan",
+      "Phần trăm lượng hoạt chất ghi trên nhãn được giải phóng (hòa tan) trong thời gian và điều kiện quy định ở từng chuyên luận"
+    ],
+    "correctAnswers": [
+      "Phần trăm lượng hoạt chất ghi trên nhãn được giải phóng (hòa tan) trong thời gian và điều kiện quy định ở từng chuyên luận"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 474,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 54,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 58 (ghi chú ôn thi): Trích từ mục '? thuốc mỡ tra mắt (Đ/S)' — cột Độ vô khuẩn và Giới hạn kích thước các phần tử.",
+    "prompt": "Theo DĐVN V, thuốc mỡ tra mắt phải đáp ứng những yêu cầu nào về độ vô khuẩn và giới hạn kích thước các phần tử?",
+    "options": [
+      "Thử giới hạn kích thước bằng cách trải một lượng nhỏ chế phẩm thành lớp mỏng trên bản soi kính hiển vi, phủ phiến kính lên trên và soi",
+      "Thuốc mỡ tra mắt phải vô khuẩn và không được có Staphylococcus aureus và Pseudomonas aeruginosa",
+      "Chỉ yêu cầu không có nấm men, không cần kiểm tra Pseudomonas aeruginosa",
+      "Không được có phần tử nào của thuốc có kích thước lớn hơn 75 µm",
+      "Được phép có tối đa 8 phần tử thuốc có kích thước lớn hơn 75 µm"
+    ],
+    "correctAnswers": [
+      "Thử giới hạn kích thước bằng cách trải một lượng nhỏ chế phẩm thành lớp mỏng trên bản soi kính hiển vi, phủ phiến kính lên trên và soi",
+      "Thuốc mỡ tra mắt phải vô khuẩn và không được có Staphylococcus aureus và Pseudomonas aeruginosa",
+      "Không được có phần tử nào của thuốc có kích thước lớn hơn 75 µm"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 475,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 55,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 58 (ghi chú ôn thi, tiếp trang 59): Trích mục \"? thuốc mỡ tra mắt (Đ/S)\" — cột Các phần tử kim loại. PDF có lỗi đánh máy ở dòng \"quá 10 ống\" (thực tế theo DĐVN V là không quá 1 ống trong 10 ống ở lần 1); đã chuẩn hóa theo DĐVN V.",
+    "prompt": "Trong phép thử các phần tử kim loại đối với thuốc mỡ tra mắt (DĐVN V), phát biểu nào sau đây đúng?",
+    "options": [
+      "Chiếu sáng từ trên xuống bằng đèn đặt ở góc 45° so với mặt phẳng bản soi; đếm các phần tử kim loại sáng bóng lớn hơn 50 µm",
+      "Nếu thử lại lần 2 với 20 ống khác (tổng 30 ống): đạt yêu cầu nếu không quá 3 ống chứa quá 8 phần tử mỗi ống và tổng số không quá 150 phần tử",
+      "Lấy 10 ống thuốc bóp vào từng đĩa petri đường kính 6 cm, đun nóng đến 80 – 85 °C trong 2 giờ rồi làm nguội và làm đông lạnh trước khi soi kính hiển vi",
+      "Đếm các phần tử kim loại có kích thước dưới 10 µm trực tiếp ở nhiệt độ phòng mà không cần đun chảy",
+      "Lần 1 (10 ống): đạt yêu cầu nếu không quá 1 ống chứa nhiều hơn 8 phần tử và tổng số không quá 50 phần tử trong 10 ống"
+    ],
+    "correctAnswers": [
+      "Chiếu sáng từ trên xuống bằng đèn đặt ở góc 45° so với mặt phẳng bản soi; đếm các phần tử kim loại sáng bóng lớn hơn 50 µm",
+      "Nếu thử lại lần 2 với 20 ống khác (tổng 30 ống): đạt yêu cầu nếu không quá 3 ống chứa quá 8 phần tử mỗi ống và tổng số không quá 150 phần tử",
+      "Lấy 10 ống thuốc bóp vào từng đĩa petri đường kính 6 cm, đun nóng đến 80 – 85 °C trong 2 giờ rồi làm nguội và làm đông lạnh trước khi soi kính hiển vi",
+      "Lần 1 (10 ống): đạt yêu cầu nếu không quá 1 ống chứa nhiều hơn 8 phần tử và tổng số không quá 50 phần tử trong 10 ống"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 476,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 56,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 59 là bản scan tài liệu tham khảo DĐVN V Phụ lục 11 (không phải đề thi/viết tay); câu hỏi được trích xuất từ quy định thời gian rã thuốc đạn chưa có trong ngân hàng câu hỏi cũ.",
+    "prompt": "Theo DĐVN V (Phụ lục 11), nếu không có quy định khác trong chuyên luận riêng, thời gian rã của thuốc đạn có tá dược thân mỡ và thuốc đạn tan trong nước lần lượt là:",
+    "options": [
+      "Không quá 60 phút (thân mỡ) và không quá 30 phút (tan trong nước)",
+      "Không quá 30 phút (thân mỡ) và không quá 60 phút (tan trong nước)",
+      "Không quá 45 phút (thân mỡ) và không quá 90 phút (tan trong nước)",
+      "Không quá 15 phút (thân mỡ) và không quá 30 phút (tan trong nước)"
+    ],
+    "correctAnswers": [
+      "Không quá 30 phút (thân mỡ) và không quá 60 phút (tan trong nước)"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 477,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 57,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 59 là bản scan tài liệu tham khảo DĐVN V Phụ lục 11; câu hỏi được trích xuất từ quy định thời gian rã nang đặt trực tràng, nang đặt âm đạo (đánh giá như nang đặt trực tràng) và viên nén đặt âm đạo.",
+    "prompt": "Theo DĐVN V (Phụ lục 11), thời gian rã của nang đặt trực tràng, nang đặt âm đạo và viên nén đặt âm đạo (nếu không có quy định khác trong chuyên luận riêng) không được quá:",
+    "options": [
+      "60 phút",
+      "15 phút",
+      "30 phút",
+      "45 phút"
+    ],
+    "correctAnswers": [
+      "30 phút"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 478,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 58,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 59 là bản scan tài liệu tham khảo DĐVN V Phụ lục 11; câu hỏi được trích xuất từ quy định thời gian rã thuốc trứng.",
+    "prompt": "Theo DĐVN V (Phụ lục 11), nếu không có quy định khác trong chuyên luận riêng, thời gian rã của thuốc trứng không được quá:",
+    "options": [
+      "90 phút",
+      "30 phút",
+      "60 phút",
+      "15 phút"
+    ],
+    "correctAnswers": [
+      "60 phút"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 479,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 59,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 59 (ghi chú ôn thi, ảnh scan Phụ lục 11 DĐVN V — page_59.jpg): Trích quy trình thử độ rã thuốc đạn và viên nén đặt âm đạo.",
+    "prompt": "Theo Phụ lục 11 DĐVN V về thử độ rã thuốc đạn và viên nén đặt âm đạo, những quy định nào sau đây đúng?",
+    "options": [
+      "Môi trường thử độ rã thuốc đạn dùng ít nhất 4 lít nước ấm ở nhiệt độ 36 °C đến 37 °C, thiết bị ngập 90 mm và xoay ngược 10 phút một lần",
+      "Khi thử viên nén đặt âm đạo, đặt thiết bị vào bồn chứa nước ấm (36 °C đến 37 °C) và đậy tấm kính giữ ẩm; lặp lại với 2 viên khác",
+      "Chỉ thử trên 1 viên duy nhất và đọc kết quả sau 5 phút",
+      "Lặp lại toàn bộ thử nghiệm với 2 viên khác (tổng cộng 3 viên)",
+      "Môi trường thử độ rã thuốc đạn được giữ ở nhiệt độ 50 °C và không cần xoay ngược thiết bị"
+    ],
+    "correctAnswers": [
+      "Môi trường thử độ rã thuốc đạn dùng ít nhất 4 lít nước ấm ở nhiệt độ 36 °C đến 37 °C, thiết bị ngập 90 mm và xoay ngược 10 phút một lần",
+      "Khi thử viên nén đặt âm đạo, đặt thiết bị vào bồn chứa nước ấm (36 °C đến 37 °C) và đậy tấm kính giữ ẩm; lặp lại với 2 viên khác",
+      "Lặp lại toàn bộ thử nghiệm với 2 viên khác (tổng cộng 3 viên)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 480,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 60,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 60 (ghi chú ôn thi): Dữ liệu trích nguyên từ bảng so sánh thử độ hòa tan Viên nang Cephalexin – Viên bao Ibuprofen.",
+    "prompt": "Theo DĐVN V, khi thử độ hòa tan Viên nang Cephalexin, những quy định nào sau đây đúng?",
+    "options": [
+      "Thiết bị thử: Giỏ quay; Tốc độ: 100 vòng/phút",
+      "Môi trường hòa tan: 1000 ml nước; Thời gian: 45 phút",
+      "Thiết bị thử: Cánh khuấy với tốc độ 50 vòng/phút trong 900 ml đệm phosphat pH 7,2",
+      "Yêu cầu: không được ít hơn 80% lượng cephalexin ghi trên nhãn được hòa tan trong 45 phút",
+      "Pha loãng dịch lọc đến nồng độ 25 µg/ml, đo độ hấp thụ ở bước sóng 262 nm với mẫu trắng là nước và so sánh với mẫu chuẩn cùng nồng độ"
+    ],
+    "correctAnswers": [
+      "Thiết bị thử: Giỏ quay; Tốc độ: 100 vòng/phút",
+      "Môi trường hòa tan: 1000 ml nước; Thời gian: 45 phút",
+      "Yêu cầu: không được ít hơn 80% lượng cephalexin ghi trên nhãn được hòa tan trong 45 phút",
+      "Pha loãng dịch lọc đến nồng độ 25 µg/ml, đo độ hấp thụ ở bước sóng 262 nm với mẫu trắng là nước và so sánh với mẫu chuẩn cùng nồng độ"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 481,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 61,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 60 (ghi chú ôn thi): Dữ liệu trích từ bảng so sánh thử độ hòa tan Viên bao Ibuprofen (lưu ý PDF có lỗi gõ '100ml' ở cuối dòng pha đệm phosphat pH 7,2, thực tế DĐVN V là vừa đủ 1000 ml).",
+    "prompt": "Theo DĐVN V, khi thử độ hòa tan Viên bao Ibuprofen, những quy định nào sau đây đúng?",
+    "options": [
+      "Môi trường hòa tan: 900 ml dung dịch đệm phosphat pH 7,2; Thời gian: 60 phút",
+      "Thiết bị thử: Giỏ quay ở tốc độ 100 vòng/phút và đo ở bước sóng 262 nm",
+      "Thiết bị thử: Cánh khuấy; Tốc độ: 50 vòng/phút",
+      "Đo độ hấp thụ ở bước sóng 221 nm (cuvet thạch anh 1 cm, mẫu trắng là đệm phosphat pH 7,2), tính hàm lượng theo A(1%, 1cm) = 449",
+      "Yêu cầu: không được ít hơn 85% lượng ibuprofen ghi trên nhãn được hòa tan trong 60 phút"
+    ],
+    "correctAnswers": [
+      "Môi trường hòa tan: 900 ml dung dịch đệm phosphat pH 7,2; Thời gian: 60 phút",
+      "Thiết bị thử: Cánh khuấy; Tốc độ: 50 vòng/phút",
+      "Đo độ hấp thụ ở bước sóng 221 nm (cuvet thạch anh 1 cm, mẫu trắng là đệm phosphat pH 7,2), tính hàm lượng theo A(1%, 1cm) = 449",
+      "Yêu cầu: không được ít hơn 85% lượng ibuprofen ghi trên nhãn được hòa tan trong 60 phút"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 482,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 62,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 60 (ghi chú ôn thi, tiếp trang 61): Trích từ mục \"? Tiến hành thử độ tan độ rã viên nang giải phóng đặc biệt\" — cột Thử tốc độ hòa tan viên nén và viên nang bao tan ở ruột.",
+    "prompt": "Khi thử tốc độ hòa tan của viên nén và viên nang bao tan ở ruột theo DĐVN V, những phát biểu nào sau đây đúng?",
+    "options": [
+      "Giai đoạn 1: dùng 1000 ml dung dịch HCl 0,1 M, thử trong 2 giờ",
+      "Giai đoạn 2: dùng 1000 ml dung dịch đệm phosphat pH 6,8, thử trong 45 phút",
+      "Ở giai đoạn 2 chỉ cần đạt tối thiểu 50% lượng hoạt chất giải phóng",
+      "Giai đoạn 1 dùng dung dịch đệm phosphat pH 6,8 trong 45 phút rồi mới chuyển sang HCl 0,1 M",
+      "Đánh giá: lượng hoạt chất giải phóng của cả 6 viên thử phải không dưới 70% lượng quy định (nếu có 1 viên không đạt thì thử với 6 viên khác, cả 6 viên đều phải đạt)"
+    ],
+    "correctAnswers": [
+      "Giai đoạn 1: dùng 1000 ml dung dịch HCl 0,1 M, thử trong 2 giờ",
+      "Giai đoạn 2: dùng 1000 ml dung dịch đệm phosphat pH 6,8, thử trong 45 phút",
+      "Đánh giá: lượng hoạt chất giải phóng của cả 6 viên thử phải không dưới 70% lượng quy định (nếu có 1 viên không đạt thì thử với 6 viên khác, cả 6 viên đều phải đạt)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 483,
+    "chapterId": 5,
+    "chapter": "Chương 5",
+    "chapterTitle": "Kiểm nghiệm các dạng bào chế",
+    "questionNumber": 63,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 60 (ghi chú ôn thi, tiếp trang 61): Trích từ mục Thử độ rã viên nén và viên nang bao tan ở ruột và cách pha đệm phosphat pH 6,8.",
+    "prompt": "Khi thử độ rã của viên nén và viên nang bao tan ở ruột theo DĐVN V, quy định nào sau đây đúng?",
+    "options": [
+      "Ở giai đoạn 1 trong HCl 0,1 M, các viên phải rã hoàn toàn trong vòng 30 phút",
+      "Pha đệm phosphat pH 6,8 bằng cách trộn dung dịch HCl 0,1 N và dung dịch natri phosphat 0,2 N theo tỷ lệ 3 : 1, điều chỉnh pH đến 6,8 ± 0,05",
+      "Pha đệm phosphat pH 6,8 bằng cách trộn dung dịch HCl 0,1 N và natri phosphat 0,2 N theo tỷ lệ 1 : 3",
+      "Giai đoạn 2: thử trong dung dịch đệm phosphat pH 6,8 trong 60 phút (nếu có viên dính đĩa thì thử lại với 6 viên khác)",
+      "Giai đoạn 1: thử trong môi trường HCl 0,1 M trong 120 phút, tất cả các viên thử phải còn nguyên vẹn, không thể hiện sự giải phóng hoạt chất"
+    ],
+    "correctAnswers": [
+      "Pha đệm phosphat pH 6,8 bằng cách trộn dung dịch HCl 0,1 N và dung dịch natri phosphat 0,2 N theo tỷ lệ 3 : 1, điều chỉnh pH đến 6,8 ± 0,05",
+      "Giai đoạn 2: thử trong dung dịch đệm phosphat pH 6,8 trong 60 phút (nếu có viên dính đĩa thì thử lại với 6 viên khác)",
+      "Giai đoạn 1: thử trong môi trường HCl 0,1 M trong 120 phút, tất cả các viên thử phải còn nguyên vẹn, không thể hiện sự giải phóng hoạt chất"
+    ],
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 484,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 59,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 51 (ghi chú ôn thi): Câu 120 trong PDF bị lỗi ghép/in nhầm số liệu (\"2.31\", \"3.25\"); đáp án được chuẩn hóa theo phân loại vùng khí hậu WHO/ICH.",
+    "prompt": "Theo phân loại vùng khí hậu trong thử nghiệm độ ổn định thuốc của WHO, điều kiện nhiệt độ và độ ẩm đặc trưng của Vùng khí hậu I, II, III và IV lần lượt là:",
+    "options": [
+      "Vùng I: 15 °C / 45% RH; Vùng II: 21 °C / 50% RH; Vùng III: 25 °C / 35% RH; Vùng IV: 35 °C / 70% RH",
+      "Vùng I: 20 °C / 50% RH; Vùng II: 25 °C / 55% RH; Vùng III: 28 °C / 45% RH; Vùng IV: 37 °C / 80% RH",
+      "Vùng I: 25 °C / 60% RH; Vùng II: 30 °C / 70% RH; Vùng III: 35 °C / 40% RH; Vùng IV: 40 °C / 75% RH",
+      "Vùng I: 21 °C / 45% RH; Vùng II: 25 °C / 60% RH; Vùng III: 30 °C / 35% RH; Vùng IV: 30 °C / 65–75% RH"
+    ],
+    "correctAnswers": [
+      "Vùng I: 21 °C / 45% RH; Vùng II: 25 °C / 60% RH; Vùng III: 30 °C / 35% RH; Vùng IV: 30 °C / 65–75% RH"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 485,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 60,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 52 (ghi chú ôn thi): Trích danh sách các phương pháp phân tích nghiên cứu độ ổn định dưới câu 121.",
+    "prompt": "Trong nghiên cứu độ ổn định thuốc, các phương pháp phân tích nào sau đây được sử dụng để xác định hoạt chất và phát hiện tạp chất liên quan hoặc tạp chất phân hủy?",
+    "options": [
+      "Sắc ký lớp mỏng để phát hiện tạp chất phân hủy",
+      "Quang phổ UV–VIS để định lượng hoạt chất",
+      "Chỉ dùng phép thử độ rã để định lượng tạp chất phân hủy",
+      "Sắc ký khí, sắc ký lỏng để xác định lượng chất dưới ppm và định lượng nhiều thành phần trong hỗn hợp",
+      "Các phương pháp hiện đại như nhiễu xạ tia X, nhiệt vi phân"
+    ],
+    "correctAnswers": [
+      "Sắc ký lớp mỏng để phát hiện tạp chất phân hủy",
+      "Quang phổ UV–VIS để định lượng hoạt chất",
+      "Sắc ký khí, sắc ký lỏng để xác định lượng chất dưới ppm và định lượng nhiều thành phần trong hỗn hợp",
+      "Các phương pháp hiện đại như nhiễu xạ tia X, nhiệt vi phân"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 486,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 61,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 52 (ghi chú ôn thi): Biên soạn từ câu 122–123 'Lô sản xuất là cái nào trong 5 cái dưới'.",
+    "prompt": "Trong kiểm tra độ ổn định thuốc, khái niệm “Lô sản xuất (Batch)” được hiểu đúng là:",
+    "options": [
+      "Hạn sử dụng dự kiến của chế phẩm",
+      "Ngày hoàn thành đóng gói sản phẩm",
+      "Số ký hiệu lô được in trên nhãn bao bì thuốc",
+      "Một lượng xác định của sản phẩm được sản xuất theo một quy trình (trong cùng một đợt) và được coi là đồng nhất"
+    ],
+    "correctAnswers": [
+      "Một lượng xác định của sản phẩm được sản xuất theo một quy trình (trong cùng một đợt) và được coi là đồng nhất"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 487,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 62,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 53 (ghi chú ôn thi): Trích ví dụ tần suất lấy mẫu nghiên cứu độ ổn định liên tục ở quy mô công nghiệp.",
+    "prompt": "Đối với nghiên cứu độ ổn định một cách liên tục ở quy mô công nghiệp (theo chương trình đã định trước), tần suất lấy mẫu đối với công thức ổn định và công thức không ổn định lần lượt là:",
+    "options": [
+      "Cả hai loại công thức đều chỉ lấy mẫu 1 lần duy nhất khi cấp số đăng ký",
+      "Công thức ổn định: cứ 2 năm lấy mẫu trên 1 lô; Công thức không ổn định: 1 năm lấy mẫu trên 1 lô",
+      "Công thức ổn định: cứ 5 năm lấy mẫu trên 1 lô; Công thức không ổn định: cứ 3 năm lấy mẫu trên 1 lô",
+      "Công thức ổn định: 1 năm lấy mẫu trên 1 lô; Công thức không ổn định: cứ 2 năm lấy mẫu trên 1 lô"
+    ],
+    "correctAnswers": [
+      "Công thức ổn định: cứ 2 năm lấy mẫu trên 1 lô; Công thức không ổn định: 1 năm lấy mẫu trên 1 lô"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 488,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 63,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Chuyển từ gợi ý đề thi tr.53 (PDF KNT(bản đủ) — mục 125 Lấy mẫu: '? Thuốc ổn định thì chọn 2 lần 2 lô' / 'Với dược chất tương đối ổn định: Lấy 2 mẫu ở 2 lô sản xuất khác nhau').",
+    "prompt": "Trong nghiên cứu độ ổn định thuốc theo quy định lấy mẫu, đối với dược chất tương đối ổn định, cần lấy số lượng mẫu và số lô sản xuất như thế nào?",
+    "options": [
+      "Lấy 1 mẫu ở 1 lô sản xuất đại diện",
+      "Lấy 2 mẫu ở 2 lô sản xuất khác nhau",
+      "Lấy 3 mẫu ở 3 lô sản xuất khác nhau",
+      "Lấy 5 mẫu ở 5 lô sản xuất liên tiếp"
+    ],
+    "correctAnswers": [
+      "Lấy 2 mẫu ở 2 lô sản xuất khác nhau"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 489,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 64,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Chuyển từ gợi ý đề thi tr.53 (PDF KNT(bản đủ) — mục 125 Lấy mẫu: '? Thuốc không ổn định chọn 3 lần 3 lô' / 'Nếu dược chất kém bền hoặc có ít tài liệu đã công bố, cần lấy 3 mẫu ở 3 lô khác nhau').",
+    "prompt": "Trong nghiên cứu độ ổn định thuốc, đối với dược chất kém bền hoặc có ít tài liệu đã công bố, cần lấy số lượng mẫu và số lô sản xuất như thế nào?",
+    "options": [
+      "Lấy 3 mẫu ở 3 lô sản xuất khác nhau",
+      "Lấy 2 mẫu ở 2 lô sản xuất khác nhau",
+      "Lấy 1 mẫu ở 2 lô sản xuất khác nhau",
+      "Lấy 4 mẫu ở 2 lô sản xuất khác nhau"
+    ],
+    "correctAnswers": [
+      "Lấy 3 mẫu ở 3 lô sản xuất khác nhau"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 490,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 65,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 54 (ghi chú ôn thi): Trích từ câu hỏi nhớ lại dưới mục 127 '? Sai số cho phép của độ ẩm khi thử dài hạn là bao nhiêu (5%)'.",
+    "prompt": "Trong phương pháp thử độ ổn định dài hạn, sai số cho phép của độ ẩm (tương tự phương pháp thử cấp tốc) là:",
+    "options": [
+      "± 10%",
+      "± 1%",
+      "± 2%",
+      "± 5%"
+    ],
+    "correctAnswers": [
+      "± 5%"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 491,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 66,
+    "isMatching": false,
+    "questionType": "multiple_choice",
+    "typeLabel": "Nhiều đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 54 (ghi chú ôn thi): Trích nguyên văn 3 yếu tố ở mục 128 'Khi đánh giá độ ổn định cần xem xét đến các yếu tố'.",
+    "prompt": "Khi đánh giá độ ổn định của thuốc, cần xem xét đến những yếu tố nào sau đây?",
+    "options": [
+      "Vùng khí hậu cho thuốc lưu hành",
+      "Tài liệu đã công bố liên quan đến độ ổn định của thuốc cần nghiên cứu",
+      "Giá thành bán lẻ của chế phẩm",
+      "Tính chất và đặc điểm của dược chất trong chế phẩm",
+      "Màu sắc nhãn bao bì thứ cấp"
+    ],
+    "correctAnswers": [
+      "Vùng khí hậu cho thuốc lưu hành",
+      "Tài liệu đã công bố liên quan đến độ ổn định của thuốc cần nghiên cứu",
+      "Tính chất và đặc điểm của dược chất trong chế phẩm"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "id": 492,
+    "chapterId": 6,
+    "chapter": "Chương 6",
+    "chapterTitle": "Độ ổn định và tuổi thọ của thuốc",
+    "questionNumber": 67,
+    "isMatching": false,
+    "questionType": "single_choice",
+    "typeLabel": "Một đáp án",
+    "needsReview": true,
+    "warningNote": "Trang 54 (ghi chú ôn thi): Trích từ mục 129 'Dược chất kém bền'.",
+    "prompt": "Trong thử nghiệm đánh giá độ ổn định đối với dược chất kém bền, điều kiện bảo quản ban đầu và điều kiện tăng nhiệt độ nếu chưa có dấu hiệu phân hủy là:",
+    "options": [
+      "Bảo quản 30 ngày ở 30 °C, độ ẩm 60%; nếu không phân hủy thì giảm xuống 15 °C trong 7 ngày",
+      "Bảo quản 30 ngày ở 50 °C, độ ẩm 100%; nếu không có dấu hiệu phân hủy thì tăng lên 70 °C trong thời gian tiếp theo 3 – 7 ngày",
+      "Bảo quản 7 ngày ở 40 °C, độ ẩm 75%; nếu không phân hủy thì tăng lên 50 °C trong 30 ngày",
+      "Bảo quản 6 tháng ở 40 °C, độ ẩm 75%; nếu không phân hủy thì tăng lên 60 °C trong 12 tháng"
+    ],
+    "correctAnswers": [
+      "Bảo quản 30 ngày ở 50 °C, độ ẩm 100%; nếu không có dấu hiệu phân hủy thì tăng lên 70 °C trong thời gian tiếp theo 3 – 7 ngày"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "hasImage": false,
+    "image": null
+  }
+]
