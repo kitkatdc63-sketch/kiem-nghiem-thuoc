@@ -6404,8 +6404,8 @@
                     }`}
                   >
                     <span>👤</span>
-                    <span className="hidden sm:inline max-w-[100px] xl:max-w-[130px] 2xl:max-w-[180px] truncate">
-                      {studentName} <span className="hidden xl:inline text-[10px] opacity-80 font-mono">({studentCode})</span>
+                    <span className="hidden lg:inline max-w-[100px] xl:max-w-[120px] 2xl:max-w-[180px] truncate">
+                      {studentName} <span className="hidden 2xl:inline text-[10px] opacity-80 font-mono">({studentCode})</span>
                     </span>
                     <span className={`hidden min-[380px]:inline text-[9px] transition-transform duration-200 ${isStudentPopoverOpen ? 'rotate-180' : ''}`}>▾</span>
                   </button>
@@ -6558,8 +6558,8 @@
 
             {/* Chapter Bar in Practice Mode (Tier 3a) */}
             {mode === 'practice' && (
-              <div className="border-t border-black/[0.04] dark:border-white/[0.06] px-2.5 sm:px-6 py-2 sm:overflow-x-auto scrollbar-none">
-                <div className="max-w-7xl mx-auto flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2">
+              <div className="border-t border-black/[0.04] dark:border-white/[0.06] px-2.5 sm:px-6 py-2 xl:overflow-x-auto scrollbar-none">
+                <div className="max-w-7xl mx-auto flex flex-wrap xl:flex-nowrap items-center gap-1.5 sm:gap-2">
                   <button
                     data-chapter-id="all"
                     onClick={() => handleSelectChapter('all')}
@@ -7018,18 +7018,18 @@
                     {timerConfig.sessionEnabled && (
                       <div
                         id="session-timer-bar"
-                        className={`px-3 py-2 rounded-2xl border flex items-center gap-2.5 transition-colors ${
+                        className={`px-2 sm:px-3 py-1.5 sm:py-2 rounded-2xl border flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2.5 transition-colors ${
                           sessionTimerRemaining <= 60 && !isSessionTimerPaused
                             ? 'bg-rose-500/10 border-rose-500/35'
                             : 'bg-indigo-500/[0.06] dark:bg-indigo-500/[0.12] border-indigo-500/20'
                         }`}
                       >
-                        <span className={sessionTimerRemaining <= 60 && !isSessionTimerPaused ? 'animate-pulse text-rose-500 text-sm' : 'text-indigo-500 text-sm'}>⏳</span>
-                        <span className="text-[11px] font-bold uppercase tracking-wide text-indigo-700 dark:text-indigo-300 whitespace-nowrap">Toàn bài</span>
-                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[52px] ${sessionTimerRemaining <= 60 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
+                        <span className={sessionTimerRemaining <= 60 && !isSessionTimerPaused ? 'animate-pulse text-rose-500 text-xs sm:text-sm' : 'text-indigo-500 text-xs sm:text-sm'}>⏳</span>
+                        <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wide text-indigo-700 dark:text-indigo-300 whitespace-nowrap">Toàn bài</span>
+                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[42px] sm:min-w-[52px] ${sessionTimerRemaining <= 60 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
                           {formatTime(sessionTimerRemaining)}
                         </span>
-                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[40px]">
+                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[24px] sm:min-w-[40px]">
                           <div
                             className={`h-full rounded-full transition-all duration-300 ${sessionTimerRemaining <= 60 ? 'bg-rose-500' : 'bg-indigo-500'}`}
                             style={{ width: `${Math.max(0, Math.min(100, (sessionTimerRemaining / ((timerConfig.sessionMinutes || 15) * 60)) * 100))}%` }}
@@ -7039,7 +7039,7 @@
                           type="button"
                           onClick={() => setIsSessionTimerPaused(v => !v)}
                           title={isSessionTimerPaused ? 'Tiếp tục đồng hồ toàn bài' : 'Tạm dừng đồng hồ toàn bài'}
-                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
                         >
                           {isSessionTimerPaused ? '▶️' : '⏸️'}
                         </button>
@@ -7047,7 +7047,7 @@
                           type="button"
                           onClick={() => { setSessionTimerRemaining((timerConfig.sessionMinutes || 15) * 60); setIsSessionTimerPaused(false); }}
                           title="Đặt lại đồng hồ toàn bài"
-                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
                         >
                           ↺
                         </button>
@@ -7055,7 +7055,7 @@
                           type="button"
                           onClick={() => { setTempTimerConfig(normalizeTimerConfig(timerConfig)); setIsTimerModalOpen(true); }}
                           title="Cài đặt hẹn giờ"
-                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
                         >
                           ⚙️
                         </button>
@@ -7065,18 +7065,18 @@
                     {timerConfig.questionEnabled && (
                       <div
                         id="question-timer-bar"
-                        className={`px-3 py-2 rounded-2xl border flex items-center gap-2.5 transition-colors ${
+                        className={`px-2 sm:px-3 py-1.5 sm:py-2 rounded-2xl border flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2.5 transition-colors ${
                           questionTimedOut || (questionTimerRemaining <= 5 && !isQuestionTimerPaused)
                             ? 'bg-rose-500/10 border-rose-500/35'
                             : 'bg-black/[0.03] dark:bg-white/[0.05] border-black/[0.05] dark:border-white/[0.08]'
                         }`}
                       >
-                        <span className={questionTimerRemaining <= 5 && !isQuestionTimerPaused ? 'animate-bounce text-rose-500 text-sm' : 'text-amber-500 text-sm'}>⏱️</span>
-                        <span className="text-[11px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 whitespace-nowrap">Câu này</span>
-                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[44px] ${questionTimedOut || questionTimerRemaining <= 5 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
+                        <span className={questionTimerRemaining <= 5 && !isQuestionTimerPaused ? 'animate-bounce text-rose-500 text-xs sm:text-sm' : 'text-amber-500 text-xs sm:text-sm'}>⏱️</span>
+                        <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 whitespace-nowrap">Câu này</span>
+                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[38px] sm:min-w-[44px] ${questionTimedOut || questionTimerRemaining <= 5 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
                           {questionTimedOut ? 'Hết giờ' : `${questionTimerRemaining}s`}
                         </span>
-                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[40px]">
+                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[24px] sm:min-w-[40px]">
                           <div
                             className={`h-full rounded-full transition-all duration-300 ${questionTimedOut || questionTimerRemaining <= 5 ? 'bg-rose-500' : 'bg-amber-500'}`}
                             style={{ width: `${Math.max(0, Math.min(100, (questionTimerRemaining / (timerConfig.questionSeconds || 30)) * 100))}%` }}
@@ -7086,7 +7086,7 @@
                           type="button"
                           onClick={() => { setQuestionTimerRemaining(p => p + 15); setQuestionTimedOut(false); }}
                           title="Cộng thêm 15 giây cho câu này"
-                          className="px-2 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold whitespace-nowrap"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold whitespace-nowrap"
                         >
                           +15s
                         </button>
@@ -7094,7 +7094,7 @@
                           type="button"
                           onClick={() => setIsQuestionTimerPaused(v => !v)}
                           title={isQuestionTimerPaused ? 'Tiếp tục đồng hồ câu' : 'Tạm dừng đồng hồ câu'}
-                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
                         >
                           {isQuestionTimerPaused ? '▶️' : '⏸️'}
                         </button>
@@ -7102,7 +7102,7 @@
                           type="button"
                           onClick={() => { setQuestionTimerRemaining(timerConfig.questionSeconds || 30); setQuestionTimedOut(false); setIsQuestionTimerPaused(false); }}
                           title="Chạy lại đồng hồ câu này"
-                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
                         >
                           ↺
                         </button>
@@ -7111,7 +7111,7 @@
                             type="button"
                             onClick={() => { setTempTimerConfig(normalizeTimerConfig(timerConfig)); setIsTimerModalOpen(true); }}
                             title="Cài đặt hẹn giờ"
-                            className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                            className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
                           >
                             ⚙️
                           </button>
